@@ -1,16 +1,65 @@
 {
   "metadata": {
-    "atualizado_em": "2026-11-28T14:56:09.342663-03:00",
+    "atualizado_em": "2026-11-29T15:27:10.505681-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 183,
-    "falhas_de_coleta": [
-      "MDIC - Informativos de Comércio Exterior: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/comercio-exterior/estatisticas/informativos/RSS (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
-      "MDIC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/noticias (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
-    ]
+    "novos_itens_encontrados": 171,
+    "falhas_de_coleta": []
   },
   "noticias": [
+    {
+      "id": "e3b5f88baea9eff91cb4",
+      "titulo": "Nota sobre as tarifas dos Estados Unidos para aeronaves e açúcar brasileiro",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/nota-sobre-as-tarifas-dos-estados-unidos-para-aeronaves-e-acucar-brasileiro",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-29T15:27:10.486530-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "Estados Unidos",
+        "MDIC"
+      ]
+    },
+    {
+      "id": "b79c9ba0505aceaf3f55",
+      "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC)",
+      "resumo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC) Move Brasil Nova Estratégia BIM BR Brasil Mais Produtivo Conselho Nacional de Fertilizantes e Nutrição de Plantas (CONFERT) Construa Brasil Depreciação Acelerada Observatório do Comércio Eletrônico Comércio e Serviços Inovação e Transformação Digital Ex-Tarifário Processo Produtivo Básico (PPB) Setor Automotivo Setor Naval Regime Especial…",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-29T15:27:10.443446-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "USTR",
+        "MDIC"
+      ]
+    },
+    {
+      "id": "48c70d3651f0dd306c99",
+      "titulo": "Secretaria-Executiva",
+      "resumo": "Secretaria-Executiva Câmara de Comércio Exterior (Camex) Conselho Nacional de Desenvolvimento Industrial (CNDI) Conselho Nacional das Zonas de Processamento de Exportação (CZPE)",
+      "url": "https://www.gov.br/mdic/pt-br/composicao/se",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-29T15:27:10.425929-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR",
+        "MDIC"
+      ]
+    },
     {
       "id": "38caf795bffc31888e1d",
       "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
@@ -18,7 +67,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-28T14:55:20.557641-03:00",
+      "data_publicacao": "2026-11-29T15:27:09.914181-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -33,7 +82,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-28T14:55:20.554525-03:00",
+      "data_publicacao": "2026-11-29T15:27:09.911510-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -48,7 +97,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-28T14:55:20.552569-03:00",
+      "data_publicacao": "2026-11-29T15:27:09.909998-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -63,7 +112,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-28T14:55:20.550499-03:00",
+      "data_publicacao": "2026-11-29T15:27:09.908186-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -108,40 +157,6 @@
       ]
     },
     {
-      "id": "b79c9ba0505aceaf3f55",
-      "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC)",
-      "resumo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC) Move Brasil Nova Estratégia BIM BR Brasil Mais Produtivo Conselho Nacional de Fertilizantes e Nutrição de Plantas (CONFERT) Construa Brasil Depreciação Acelerada Observatório do Comércio Eletrônico Comércio e Serviços Inovação e Transformação Digital Ex-Tarifário Processo Produtivo Básico (PPB) Setor Automotivo Setor Naval Regime Especial…",
-      "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
-      "fonte": "MDIC",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-20T15:14:07.153184-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "USTR",
-        "MDIC"
-      ]
-    },
-    {
-      "id": "48c70d3651f0dd306c99",
-      "titulo": "Secretaria-Executiva",
-      "resumo": "Secretaria-Executiva Câmara de Comércio Exterior (Camex) Conselho Nacional de Desenvolvimento Industrial (CNDI) Conselho Nacional das Zonas de Processamento de Exportação (CZPE)",
-      "url": "https://www.gov.br/mdic/pt-br/composicao/se",
-      "fonte": "MDIC",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-20T15:14:07.137264-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR",
-        "MDIC"
-      ]
-    },
-    {
       "id": "3a28211e44c9212018f0",
       "titulo": "Brasil aposta na industrialização de minerais com compromisso ambiental, afirma Márcio Elias na COP 31",
       "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
@@ -173,6 +188,21 @@
         "tarifa",
         "Brasil",
         "exportações"
+      ]
+    },
+    {
+      "id": "3dee62da10edde6e7a44",
+      "titulo": "Tarifas dos EUA levam à demissão de 180 trabalhadores de fábricas em duas cidades do Paraná",
+      "resumo": "Tarifas dos EUA levam à demissão de 180 trabalhadores de fábricas em duas cidades do Paraná GMC Online",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGVwSC1jSXdFTzJ4VWM1SGZQcWVNRnVhUG1EeHVCNDhqWHZkc05vbURoTjN6emF4TkVNVzltWHhYMFIyVjljOUQ2UmJXWFV2elB0RnVJZHZwSTVVVlhnY0R0WHFJMVJfRTBtbmNSdkFjdkRjdnFBM0hNMWxKU1l1YjgzeVk4QmJSZllkNW80M2xtbUF4aTVUeVI2NnNaejlRNnJpMFl5VGJNZDFLMjVsZC1zM3JHQnI4cnBmb1k3ZVdZMUtpelhpUmprSlhUQdIB0wFBVV95cUxOdXhDYWh1SkxFY3JxcVRsME9VN016VGJyVUpXVDNsREYwSzBoZU4tZFMxY1gxWTJDU2xUaDc2Ri1XTjBHSGpPQzZDY0U4c2hxcXlVbnNBOU9MbXV1NUJaNG51bl80MUl5TUhDWWlBZ1ZDVmlFU2twNDMyTGFsUnJvM0pOTWNDT0Y2N0w4d21pbnpyUGk3UF9OMTlob1NPYy1WWGU4OFFoZWtNWEcxLXF2MHZOQmZUZTdpdGJsWjgyT0VlLXJpUVlibDd2UlZKYzBhV2Y4?oc=5",
+      "fonte": "GMC Online",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-11-15T05:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
       ]
     },
     {
@@ -2205,22 +2235,6 @@
       ]
     },
     {
-      "id": "f23f6ed58fb03e3c14e3",
-      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
-      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas Vermelho",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
-      "fonte": "Vermelho",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
       "id": "046ad079ae87862f2e1f",
       "titulo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep",
       "resumo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep CNN Brasil",
@@ -2235,6 +2249,22 @@
         "tarifa",
         "Brasil",
         "exportações"
+      ]
+    },
+    {
+      "id": "f23f6ed58fb03e3c14e3",
+      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
+      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas Vermelho",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
+      "fonte": "Vermelho",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -2644,6 +2674,41 @@
       ]
     },
     {
+      "id": "48cc22bd762f43256c1c",
+      "titulo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe",
+      "resumo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe Agência de Notícias da Indústria",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkU4RHMyemFwVy1FTjBRMlRXTUFacmhOdnl3S1pPbnhKSlFkaWdxdkJwNS1TcDI5a0lQRDI3aEdoNFlwalo2M2VBTDhsOXZvQzM3WjFNcW4yNXJsTHAzWGMyNUhhWE1SdVV2YThoejZDbFFqM0pTOGF3OWRubjY5UXkydklPb1Z3ZWo0S2E3eUJNM3I4UlRGc2MwdmI3ZEMzVVNoZnMxcXZSOUJFWkQ4UDVmMUhsOGlqdkF6UWh2ZFdaWWVYTmt6a2lGb0tUVEc5NTZsRzJFUU9ENzM4REtKVzdqQzFWdw?oc=5",
+      "fonte": "Agência de Notícias da Indústria",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "USTR",
+        "competitividade"
+      ]
+    },
+    {
+      "id": "09aabdde5b5424bae56a",
+      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
+      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
+      "fonte": "Estadão",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "exportações"
+      ]
+    },
+    {
       "id": "ccd1d38b8b19a576bca8",
       "titulo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados",
       "resumo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados CNN Brasil",
@@ -2694,24 +2759,6 @@
       ]
     },
     {
-      "id": "48cc22bd762f43256c1c",
-      "titulo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe",
-      "resumo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe Agência de Notícias da Indústria",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkU4RHMyemFwVy1FTjBRMlRXTUFacmhOdnl3S1pPbnhKSlFkaWdxdkJwNS1TcDI5a0lQRDI3aEdoNFlwalo2M2VBTDhsOXZvQzM3WjFNcW4yNXJsTHAzWGMyNUhhWE1SdVV2YThoejZDbFFqM0pTOGF3OWRubjY5UXkydklPb1Z3ZWo0S2E3eUJNM3I4UlRGc2MwdmI3ZEMzVVNoZnMxcXZSOUJFWkQ4UDVmMUhsOGlqdkF6UWh2ZFdaWWVYTmt6a2lGb0tUVEc5NTZsRzJFUU9ENzM4REtKVzdqQzFWdw?oc=5",
-      "fonte": "Agência de Notícias da Indústria",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "USTR",
-        "competitividade"
-      ]
-    },
-    {
       "id": "3df67cfbf28053cf75fb",
       "titulo": "Setores atingidos por tarifaço dos EUA terão novo plano de socorro",
       "resumo": "Setores atingidos por tarifaço dos EUA terão novo plano de socorro Agência Brasil",
@@ -2725,23 +2772,6 @@
       "tags": [
         "tarifa",
         "Brasil"
-      ]
-    },
-    {
-      "id": "09aabdde5b5424bae56a",
-      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
-      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
-      "fonte": "Estadão",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
       ]
     },
     {
@@ -2761,10 +2791,10 @@
       ]
     },
     {
-      "id": "6374b1b061c2aaf6a60f",
-      "titulo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes'",
-      "resumo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes' G1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLXhwalMzbkFndEZoaEtIckVXOEFjRjBFMm9sTTNWNUNsOHg3Q1pxeVppTkZMM0xGN2l3Tm9idVYwQ1c1WlhmM2V5cFlVU3VJR0NBVUt4SHptTXdyVWVpYUw2M19MTTE2RC1WWHdYdkZ1Q3IzRDlVNGNtY1Vid0pJNjNRTHlVTEFsam9KMENWMkFXbmJHeWZlSUI5ck1zUEE5NkhVV3h5eF84d1pWVkgydWJ6UFBGREVBQ2dXWU51VGJFTG5zeGtDdlJiOVZiQXFaZnRrYnlQa3UzdENkVWhQOEdVc0RjcElNa1U2Nk9mWGZ4Qllqd1JaWTYxVE5BbUlLTjRKLUFrd9IBlgJBVV95cUxQeW1kdGNseEFWYnVPVVQ2dlI1WVlvazFZUnJSYW01d3pESldodmFHR1luNGdOYTVxdW04UWxxZE9yUEtSWXlXZFZFMkpJazhwcXdaTWZhZnJ2OWhPNG5GM0JhVm5UTTd3aHJQU2VOT3VjREsyUy1ZR3pMWmR4ZXVuYXdLTjhMa2xibUo1bEdWaFZETzAzLVI2bFdqTm96OExUUmhtNHdPUzRtNEZrZkRQMUlxWnNtS0pFMDRpeUxnM0p0ZE91R01iQ3BaOVhIN1I5ekZGbzFyVVRvcWtFSmZUZ2xLVm8zdmNoa00yUVlMWFYwYi1GRE0xM05GNklUdC1KWW5nallwN2lmLWN5TVVjVzkyVFp2Zw?oc=5",
+      "id": "c889321a3c4cf973c6a9",
+      "titulo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos",
+      "resumo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos G1",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzJaZUlwNTVxaDFDX3B0UEd1QW53S3ZGcUVqWUhmcnluUmpMY2JJbUw2S1pBYlNDcTc1Tzl1Vkl6UzVuTjl4UVJZcXA3cnh4Q1RXUGN0MlJhSHZNV190T0lNRFRpdnFsY2lGZEhBSVRtbW9qTE9FZHFwMjhieDBEMHBmNjlVS3Z5TVA5Y01vMENVNjY0THYzYV9kU05CTEthME96bmZ3MUFKazRpa09CcW52c3Vhby1lUThtZUtQNXRIQnNjTFJxMFFVa9IB2gFBVV95cUxQT290NzJubnNKTkdDblhTYW1PUVNWTjloUC1UbW1IUjMtYVdIZ2NZSEZYMTZHb1A0bEk0NFFQX3k2U3J1ZGFQRWhydF9tYnd6S3hEYlRBT1RpbW5WSUNsUkJVNXZiVXpwVDR4S1VCZ1ZrVVZZMjFFSndTeEE0WFR4RTZEYldpRUljYmoxTXNFa29pd1JmdXoweGFBSXMzbFVMZ2V6MnVOVmRhNU5ZSEhQR2NBUjF4eFNwVE1GbU9JOFNUbW5HU0Jic3JDWDMxY0hXcVhHQXNDaDhYUQ?oc=5",
       "fonte": "G1",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-07-16T04:00:00-03:00",
@@ -2772,7 +2802,8 @@
       "prioridade": "media",
       "foco_madeira": false,
       "tags": [
-        "tarifa"
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -2792,6 +2823,21 @@
       ]
     },
     {
+      "id": "6374b1b061c2aaf6a60f",
+      "titulo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes'",
+      "resumo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes' G1",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLXhwalMzbkFndEZoaEtIckVXOEFjRjBFMm9sTTNWNUNsOHg3Q1pxeVppTkZMM0xGN2l3Tm9idVYwQ1c1WlhmM2V5cFlVU3VJR0NBVUt4SHptTXdyVWVpYUw2M19MTTE2RC1WWHdYdkZ1Q3IzRDlVNGNtY1Vid0pJNjNRTHlVTEFsam9KMENWMkFXbmJHeWZlSUI5ck1zUEE5NkhVV3h5eF84d1pWVkgydWJ6UFBGREVBQ2dXWU51VGJFTG5zeGtDdlJiOVZiQXFaZnRrYnlQa3UzdENkVWhQOEdVc0RjcElNa1U2Nk9mWGZ4Qllqd1JaWTYxVE5BbUlLTjRKLUFrd9IBlgJBVV95cUxQeW1kdGNseEFWYnVPVVQ2dlI1WVlvazFZUnJSYW01d3pESldodmFHR1luNGdOYTVxdW04UWxxZE9yUEtSWXlXZFZFMkpJazhwcXdaTWZhZnJ2OWhPNG5GM0JhVm5UTTd3aHJQU2VOT3VjREsyUy1ZR3pMWmR4ZXVuYXdLTjhMa2xibUo1bEdWaFZETzAzLVI2bFdqTm96OExUUmhtNHdPUzRtNEZrZkRQMUlxWnNtS0pFMDRpeUxnM0p0ZE91R01iQ3BaOVhIN1I5ekZGbzFyVVRvcWtFSmZUZ2xLVm8zdmNoa00yUVlMWFYwYi1GRE0xM05GNklUdC1KWW5nallwN2lmLWN5TVVjVzkyVFp2Zw?oc=5",
+      "fonte": "G1",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
+      ]
+    },
+    {
       "id": "1763c6dd2121da15294c",
       "titulo": "Tarifas de 25%: veja produtos que serão afetados por decisão dos EUA",
       "resumo": "Tarifas de 25%: veja produtos que serão afetados por decisão dos EUA Metrópoles",
@@ -2804,22 +2850,6 @@
       "foco_madeira": false,
       "tags": [
         "tarifa"
-      ]
-    },
-    {
-      "id": "c889321a3c4cf973c6a9",
-      "titulo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos",
-      "resumo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos G1",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzJaZUlwNTVxaDFDX3B0UEd1QW53S3ZGcUVqWUhmcnluUmpMY2JJbUw2S1pBYlNDcTc1Tzl1Vkl6UzVuTjl4UVJZcXA3cnh4Q1RXUGN0MlJhSHZNV190T0lNRFRpdnFsY2lGZEhBSVRtbW9qTE9FZHFwMjhieDBEMHBmNjlVS3Z5TVA5Y01vMENVNjY0THYzYV9kU05CTEthME96bmZ3MUFKazRpa09CcW52c3Vhby1lUThtZUtQNXRIQnNjTFJxMFFVa9IB2gFBVV95cUxQT290NzJubnNKTkdDblhTYW1PUVNWTjloUC1UbW1IUjMtYVdIZ2NZSEZYMTZHb1A0bEk0NFFQX3k2U3J1ZGFQRWhydF9tYnd6S3hEYlRBT1RpbW5WSUNsUkJVNXZiVXpwVDR4S1VCZ1ZrVVZZMjFFSndTeEE0WFR4RTZEYldpRUljYmoxTXNFa29pd1JmdXoweGFBSXMzbFVMZ2V6MnVOVmRhNU5ZSEhQR2NBUjF4eFNwVE1GbU9JOFNUbW5HU0Jic3JDWDMxY0hXcVhHQXNDaDhYUQ?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
@@ -3062,6 +3092,23 @@
       ]
     },
     {
+      "id": "ecf1a50073ed9321489a",
+      "titulo": "Da indústria ao agro: Setores temem impactos de novo tarifaço dos EUA",
+      "resumo": "Da indústria ao agro: Setores temem impactos de novo tarifaço dos EUA CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaERfc3BWSFA4emtpMHk5WnR2VTFqb0lsYmV6N3liU2lyNHJxSzBBdDZJY3RjWFJjb3U5WVhvRHhHYkY3ZG95YjVVaGRhNzg3QzRoT0hYT0VHMFkwbThSVnotamMyOElYbzZwazByb1JfYlBVTTN0NVE3SjBlUkpIRkh1cFZjY3lTY0dGM3NnRHBfUTdNaVRTaDh4RmxmeTY1b3RYTVVaTXk1UzRaaE1BYXFpT21ycW9najBCanBXZy0tOENLYmc?oc=5",
+      "fonte": "CNN Brasil",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-13T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "USTR"
+      ]
+    },
+    {
       "id": "76250c08506a299e5265",
       "titulo": "Setor florestal aguarda decisão dos Estados Unidos sobre novas tarifas de importação",
       "resumo": "Setor florestal aguarda decisão dos Estados Unidos sobre novas tarifas de importação Associação das Emissoras de Radiodifusão do Paraná",
@@ -3162,6 +3209,21 @@
       ]
     },
     {
+      "id": "462b2ee0066c33f1c9d5",
+      "titulo": "Tarifa dos EUA testa exceções e ameaça cadeias do PR",
+      "resumo": "Tarifa dos EUA testa exceções e ameaça cadeias do PR Blog do Esmael",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IU3lpUFgtMWtfWUU3UHcxdXI5T3JBYmR2M01hT3JaOEJwUmlzR3kwc2lLcEFXendqdURJLVJpUEhiYmlvZHRsdkVleXZ6RGI4a21SN01kOW5td3VMREl3aWRra3VzTHNJRXZCWkdaekN5WUZ0N1E?oc=5",
+      "fonte": "Blog do Esmael",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-09T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "baixa",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
+      ]
+    },
+    {
       "id": "94895468b3b0fe050c28",
       "titulo": "APRE Florestas acompanha as audiências de comércio exterior dos Estados Unidos e aguarda com expectativa a decisão do dia 15",
       "resumo": "APRE Florestas acompanha as audiências de comércio exterior dos Estados Unidos e aguarda com expectativa a decisão do dia 15 Diário Indústria & Comércio",
@@ -3227,6 +3289,22 @@
       ]
     },
     {
+      "id": "0630687a6aff57d9cae8",
+      "titulo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil",
+      "resumo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXdHQXQ3X2JlX1RVeV94aG4weV9tT20yNTdoZlZYcGhaRnZpX2o4dHVScFkxWF8xVkpMWkNLUmNYcEJTV3lHN3o3OHo0aTBkcDF2aXJ4V0dXZFY2MW5SdHpieDQxMG41TUZZM19ReWNvczFTbGlSXzNaTi1iTHgxSEdWTzUwai14TVFsWlhocDF5d185VWRzalVXM3JKXzFGMVpxbkVNSnY3MHI5Q0ZKb0N5RXZDc1RqVElr?oc=5",
+      "fonte": "Poder360",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-07T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "8532771acf5b37026f8b",
       "titulo": "Tarifaço: Indústria fala em complementaridade e tradição para defender país",
       "resumo": "Tarifaço: Indústria fala em complementaridade e tradição para defender país CNN Brasil",
@@ -3241,22 +3319,6 @@
         "tarifa",
         "Brasil",
         "USTR"
-      ]
-    },
-    {
-      "id": "0630687a6aff57d9cae8",
-      "titulo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil",
-      "resumo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXdHQXQ3X2JlX1RVeV94aG4weV9tT20yNTdoZlZYcGhaRnZpX2o4dHVScFkxWF8xVkpMWkNLUmNYcEJTV3lHN3o3OHo0aTBkcDF2aXJ4V0dXZFY2MW5SdHpieDQxMG41TUZZM19ReWNvczFTbGlSXzNaTi1iTHgxSEdWTzUwai14TVFsWlhocDF5d185VWRzalVXM3JKXzFGMVpxbkVNSnY3MHI5Q0ZKb0N5RXZDc1RqVElr?oc=5",
-      "fonte": "Poder360",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-07T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
@@ -3422,6 +3484,22 @@
       ]
     },
     {
+      "id": "fb0a4a32939124df91ca",
+      "titulo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo",
+      "resumo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo Brasil de Fato",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS0V5dnFDcEc2WXNTYkRwOG5yR25Eb0xjVmQ4ZUNRYmZxU0RBcDd1X1B6NS01Q3ZkS3RyX3hCSnRQbVVPaGllY3d1dXZDcTF6NHA5QU1aVjFSYVdxU0NBU0JMYzExN1FXeWZfMWQ2VlhLcmI0dVg3WHppUFk5aFhPMkk4NTlhRUZWTGlVNzhwTFB6UGJlVkU3ZDRsaVhENXhzZ1puMVc1Q29qRW1mblN3bWxhaWlZZHJNeGYwMFZYN05WUnB6aHlYaGlHRWJtOEJtb1JNVDhaclFabFVJcWJiNmRLZzdiejhxNjMybEhQVFVlU25P?oc=5",
+      "fonte": "Brasil de Fato",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-03T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "4cf6bcbc120120297e13",
       "titulo": "Indústrias do Paraná vão aos EUA contra novas tarifas sobre produtos exportados",
       "resumo": "Indústrias do Paraná vão aos EUA contra novas tarifas sobre produtos exportados Bem Paraná",
@@ -3452,22 +3530,6 @@
         "tarifa",
         "madeira",
         "exportações"
-      ]
-    },
-    {
-      "id": "fb0a4a32939124df91ca",
-      "titulo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo",
-      "resumo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo Brasil de Fato",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS0V5dnFDcEc2WXNTYkRwOG5yR25Eb0xjVmQ4ZUNRYmZxU0RBcDd1X1B6NS01Q3ZkS3RyX3hCSnRQbVVPaGllY3d1dXZDcTF6NHA5QU1aVjFSYVdxU0NBU0JMYzExN1FXeWZfMWQ2VlhLcmI0dVg3WHppUFk5aFhPMkk4NTlhRUZWTGlVNzhwTFB6UGJlVkU3ZDRsaVhENXhzZ1puMVc1Q29qRW1mblN3bWxhaWlZZHJNeGYwMFZYN05WUnB6aHlYaGlHRWJtOEJtb1JNVDhaclFabFVJcWJiNmRLZzdiejhxNjMybEhQVFVlU25P?oc=5",
-      "fonte": "Brasil de Fato",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
@@ -3744,189 +3806,6 @@
       "tags": [
         "tarifa",
         "exportações"
-      ]
-    },
-    {
-      "id": "6986e041720a0bf93384",
-      "titulo": "Tarifas dos EUA afetariam 21% do que Brasil vende, diz governo",
-      "resumo": "Tarifas dos EUA afetariam 21% do que Brasil vende, diz governo CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzV3T2Y1dWxjQ2dTSTlPaW8xMXZ5TkJxRnJDMnJ4LW44VDNhUFFiS1NBSGNXV0ZsOXVpVzVwbm9FaWZ1WDl5SHFFUFI0Z2tidDNHeWNLQnIzQi00LVk5RTdHNVN5UTVGNjBZLU9STzhoWFUwODBDTHpkVWtWZGE4QWlldXJGSXp1blBzc2xMSWlaM3Uyb3dCcmRtUk9wWFhiQWpaTHRta2J0MmNrRURKRUl0Q2VwbUp2bWMw?oc=5",
-      "fonte": "CNN Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "59e29ad29077df7fc7af",
-      "titulo": "Tarifa adicional de 25% dos EUA ameaça exportações brasileiras e preocupa indústria, avalia CNI",
-      "resumo": "Tarifa adicional de 25% dos EUA ameaça exportações brasileiras e preocupa indústria, avalia CNI Agência de Notícias da Indústria",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaVNCWUpmRzI3akdKRGZpT2lSXzNCaVBYSmpvU0I0MWo2a2FQTXU3OFpvS1lLVTE2TVN4cDRPbHcweUNSSkliR0ZTOHNjWGh3czBRVGhZc0YweGZjeDBNRV9qM2JzVmVRU21FMlFFVjBKT1dLb2xtMmtiYjJRTFZVa3ZvTnIycGtBM2Roa2dlRVA2aDY3UkRRWEpJSVYtRnV1ekJpU09OUTdSdUZ5TEgzdThYbzZYUVNoa29XNTRWS0xOeVg3MnZsMHhGcThyc0hMZnhkQURXc1JVQmQ5S0h3QXlkRHVUN1k?oc=5",
-      "fonte": "Agência de Notícias da Indústria",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações",
-        "USTR"
-      ]
-    },
-    {
-      "id": "e0f5d54b53104761d5f9",
-      "titulo": "Tarifaço dos EUA pode atingir US$ 4 bi em exportações brasileiras",
-      "resumo": "Tarifaço dos EUA pode atingir US$ 4 bi em exportações brasileiras CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQU4zUlU0cHBwZGhWNHRoSkhITzNoa29sbzZfZGFOT2g0WkdzRzdqT2p2ajAwdkJjdERpSGVxYTM1NTYwaTBlY3VNMnJwTmNfcy1FZ1UzWHozUUJqR1V0cDZ2VUhrN1dFU1dFdU1CcHJYT2g3enltbFJaSzlUVUt4UzVkZW1ZRWU2eXdTQUFEUWZmWldRZXVmN1A4YjBZdzIx?oc=5",
-      "fonte": "CNN Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
-      "id": "ab8a197a0d8ef84398d8",
-      "titulo": "Novas tarifas atingem 21% do que Brasil exporta para EUA, diz ministro da Indústria",
-      "resumo": "Novas tarifas atingem 21% do que Brasil exporta para EUA, diz ministro da Indústria Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkhfUU8yamZCZ0t0Z1lwT1QxV3ZIZ25KdEZleVNrenFSRF9qS3VpbHdnTFlyY0F3SUNMMl9WclpXRkQ5VU1FUm5ZV0xPVUVSOTZWT1pvMW5wQ191WllDMUhiek10WkhvQnhHQlJMb3B6Y1NDaHAyblZsVVE4M3pKUnllN21jOUw2dXdkNzZhSkhoY3dLQjR1UWhOYnlqYUcxZ2tITmswSUJpNkV3aFZoSUtUMkpzMC0wcVRGb05nSGZ4NzdZaVlB?oc=5",
-      "fonte": "Folha de S.Paulo",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "USTR"
-      ]
-    },
-    {
-      "id": "6c9fa1f5b449f4b57db1",
-      "titulo": "Tarifas dos EUA podem atingir 21% das exportações brasileiras e acendem alerta para indústria e agronegócio",
-      "resumo": "Tarifas dos EUA podem atingir 21% das exportações brasileiras e acendem alerta para indústria e agronegócio Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWFJDM2gzTE9iXzVseGVpUlN4cnhZSE84QXZzdDQtOEtPaVV5MlMtQ1BJYklMNl9jTV9rcEZ3UGFIUjktaXFndzFqSS1CRnN1MUVUMFgtNWVSTnJHNHd4eGFOU0xjYlU2YkJ3LTRrUTQ1UnRKamdTOExDWHM5eDF5d001ZTdwenItaWhqVzNSOWkwWXpzSHN2NmJpVlh3bWxsZFZkMEwxaEI1Y1F3MUNRcjVHQXZZbzJyNkRQTHJpa3VnWGpVOU9wRUNCc1lUaHprODdmNzczOG5xSkhiVmNTRTU0cHBKTy1Ba3J1U1VzMHVQOHFEanRVRmFzRk5DRm4zTm1SeFdIR3g?oc=5",
-      "fonte": "Portal do Agronegócio",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações",
-        "USTR"
-      ]
-    },
-    {
-      "id": "551d5a03b2f9082e8bde",
-      "titulo": "CNI vê risco para exportações com tarifa de 25% dos EUA",
-      "resumo": "CNI vê risco para exportações com tarifa de 25% dos EUA Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV9WVWxCdm5NYS1LSV9tdHoyZ21jeEUzc1JFeWtYMTkzckZpVXJHbFVGWjZfODZmN0pmNWszMnI3Z3EyTGlsX18ySjR6SEVUc2tseU5xVXJPX3B4N0xqb1RMNDhwcENVakVNSGtzaGR4XzMzYkN3Y3Y4SEpLeGwxTnIyMzBSd0lMQkdSTlpaSjRKdDV0LTdkbWUyVUNLX25zYUlOcVd1czhmQW9RbFgzU3VB?oc=5",
-      "fonte": "Agência Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
-      "id": "576bd942770bccfc905b",
-      "titulo": "Ministério detalha setores mais afetados em caso de taxação pelos EUA",
-      "resumo": "Ministério detalha setores mais afetados em caso de taxação pelos EUA Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVpZUDdXVXpLbVhad19Xa1A3bWZlRmx2aEQwRC1wLVg0T0l6TWpqdXV4cER6V1FJY2V3QTVBM2M3YzU4ZEJfUElUdnlLekl2OWtJWGw0dmVRTHZXUEd1RXlDREhaUFhXSFVqMzFhUjVIeFpHdTRSMG9fRVI3X1N1N0luQ1BLNHhOM0RvQ2NFazdzM0NFTVREODhJUnFWZkJ1YWpiY0pmOW90dmY4ZTk4R3VPcW9SdGZqbDlTOHVhSlBXSWZqRVE?oc=5",
-      "fonte": "Agência Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "Brasil"
-      ]
-    },
-    {
-      "id": "48c04b366f51a80d9181",
-      "titulo": "Tarifa dos EUA pode atingir 21% das exportações brasileiras, indica governo",
-      "resumo": "Tarifa dos EUA pode atingir 21% das exportações brasileiras, indica governo Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVB6dElzYmQ2clRBSERHbFg3cmN3UjFpTE9QUXpiaW1lX3BPV2V6Q0pMcUtoaVVYYzZOeHQ0S2N4TXFIUjdjQ1FkbmZGSERzQXJpQk9EbVJJZ01SV3RJcVp2TlRuOEFabUsycnRSNGdPUGJhaXpGc0NCQjQ5TjZuWVRUckxCMldHZk9FVm5LcXppXzBGMDl5MTRTNS1HWlNmRWJiTmtiX2pOSzJydWwzMA?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
-      "id": "7b4f16c14820d535411b",
-      "titulo": "Nova tarifa dos EUA pode atingir mais de um quarto das exportações brasileiras",
-      "resumo": "Nova tarifa dos EUA pode atingir mais de um quarto das exportações brasileiras DComercio",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3FkZHAtWmR4SFpXMkxZQk1wcXlUSVdGMi1wY1ZiblhZT2dGV1hLU04yMzRpZWZaNEotZTBpMFhBcXFZRllwOF9nSmxBcDhrWTZmX1c1Mm1IWENvMXNBeE5TSXA3NS03eThZX0J3LTctOTVqd1R4UUtKc1F2OFlxbFFwR1lNc1dOeXBoM2dwSmFZRW0wVGVlc3U5MTdKcFp6cGg2RGk1NHNReVI0dVdmTm5DdGZHeE0?oc=5",
-      "fonte": "DComercio",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
-      "id": "a903d0b7ec3b150047c6",
-      "titulo": "Nova tarifa dos EUA afetaria mais o setor de máquinas e equipamentos, diz ministro",
-      "resumo": "Nova tarifa dos EUA afetaria mais o setor de máquinas e equipamentos, diz ministro valor.globo.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdnNFNFhDNnNJRVd0OVF1SmxRTnA0dTY3a1VXcHU3U2lwZGp4LW1qY2VxTmJqdkdiMjJ2Y3Y5YzFqNWRTT0k1eTY1dTctaEZJdlFOOU9PSThmWGl4SHViVHVRaUJGVlJPSk0wY1QtS2pRZ29FT1lYRFdmcmpJdEtpYThfZ1Vvbjhtb193S2lOMy00YmY0NmVnb0RGVm9jQWFtdGhxcFJqU3FxTzB6WEE4bDNRTFVrQU05Z0lNZkUwdjZ4X09Hb2d0cGI3WUMxN3JXdnFV0gHiAUFVX3lxTE9ydnJ2cEpPWnMxMGVQc09LbFNJejUzQXZiVk9LUDhVak5VM0RlZkJjMUhEVnVXamgzcEJMRFFYbzBEdC1seTRsU0FXcEdsdEJPYVNlZkxsWkNVNWhSZVpYbXMzTlJwZlhKeE5DTVFsYjFHa1NnQXFOemRzT2dSSGRFTjN3NUZzZXJMSFk0RHJqbTFOTGFOSV9VczllckxtU25aaTdFN1ZGRmpPeEh6V3Y5LXlUSTVuY0NxMmFFTm1lelB2Q3h2VjhiQWhWRU9MbTg4WnFEVFgxMVFCQW1CTlU4OWc?oc=5",
-      "fonte": "valor.globo.com",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "baixa",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
-      "id": "630c90d01b3d9fb464cd",
-      "titulo": "Urgente: Tarifa de Trump ameaça competitividade dos nossos móveis",
-      "resumo": "Urgente: Tarifa de Trump ameaça competitividade dos nossos móveis Móveis de Valor",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjNRdjkxSy1GZ3N5VVBFX2tZai05Y1pDZmJKZ1AtaE4zUGZQLThvRXVqWnREZ1RpRGF6ei1TSnI5X3lPYWZGNktNR3pBekwwMFRMMGJDNDVRX1pJY3hxNEppczdXc280bHdNeHVYVzlLeU5OMTVGYi12RmN6ZzBYdmR0WDdHZjROTHRpSTZVd190RDZKbDh2cFB0WWNSN2c?oc=5",
-      "fonte": "Móveis de Valor",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-02T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "baixa",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "competitividade"
       ]
     }
   ]
