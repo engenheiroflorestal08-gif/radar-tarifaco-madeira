@@ -1,13 +1,76 @@
 {
   "metadata": {
-    "atualizado_em": "2026-11-29T15:27:10.505681-03:00",
+    "atualizado_em": "2026-11-30T20:05:11.057302-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 171,
-    "falhas_de_coleta": []
+    "novos_itens_encontrados": 174,
+    "falhas_de_coleta": [
+      "MDIC - Informativos de Comércio Exterior: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/comercio-exterior/estatisticas/informativos/RSS (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+      "MDIC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/noticias (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+    ]
   },
   "noticias": [
+    {
+      "id": "38caf795bffc31888e1d",
+      "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-30T20:04:22.640023-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "ee8a140c9fc30264e204",
+      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-30T20:04:22.636014-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "737d1160a7ef1cf939c8",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-30T20:04:22.633510-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "cc32c6098bfbaf83c63c",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-11-30T20:04:22.630873-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
     {
       "id": "e3b5f88baea9eff91cb4",
       "titulo": "Nota sobre as tarifas dos Estados Unidos para aeronaves e açúcar brasileiro",
@@ -58,66 +121,6 @@
       "tags": [
         "USTR",
         "MDIC"
-      ]
-    },
-    {
-      "id": "38caf795bffc31888e1d",
-      "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:09.914181-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "ee8a140c9fc30264e204",
-      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:09.911510-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "737d1160a7ef1cf939c8",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:09.909998-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "cc32c6098bfbaf83c63c",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:09.908186-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
       ]
     },
     {
@@ -789,6 +792,24 @@
         "Estados Unidos",
         "exportações",
         "MDIC"
+      ]
+    },
+    {
+      "id": "413a2cd985cc4f07dd0c",
+      "titulo": "Novo tarifaço: Não existe \"plano B\" para indústria da madeira | Blogs",
+      "resumo": "Novo tarifaço: Não existe \"plano B\" para indústria da madeira | Blogs CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQajZJVVNfem9ZQjcwdkljdV91N3BkY0k5SFk2MS0xdXJwejl5WDZKSm5adWNHWl9JRkFWT3FCZFU5dXJJVE04Q05oR05PT1V6dEZjd1kzN01RTHk5c2tfeklaMXB6Z2x1Nlo0QjIwYjJFZGJfRE41YVVKUDduOGVCc0F2UXE3aUc2aGNHczU2NkpBUEt5U0I3X214aFVObmFDQWRiT1RIUkhCZ1FjWEFGejJiLWZOcjVNZzdIYXNPNnJydEh5cVJ4UGNhdDdSRzlBUVN2SFk2VQ?oc=5",
+      "fonte": "CNN Brasil",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-08-14T12:37:09-03:00",
+      "categoria": "Indústria da madeira",
+      "prioridade": "alta",
+      "foco_madeira": true,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "madeira",
+        "USTR"
       ]
     },
     {
@@ -2302,21 +2323,6 @@
       ]
     },
     {
-      "id": "27e26aba3b6e72194632",
-      "titulo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual",
-      "resumo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual Bem Paraná",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWFLUklmNDFUbmRJTWJhb2dJZmxIWWNmUEw5NzBVZGFMRHJZZzI1TWpnU1N1d1JWVlpjUVdsWko5RFV4TXpvQ3RfU19GQ1ZIdml4SkFOYWNfYk5ncE0xM3FiWTVIeU02V2xzWjBXS0VjUkhVUXRoczdBLUpYY29nWmZsMjNiRlZjbS1OcjlBVEZIYjdDOGY0cXltN2hFSXVfNktwS09wblFIYmVGbjZKNG1haC1SSG1pNTlDOTFn0gHDAUFVX3lxTE5nSFllM0ZsTXNwRWhDa3FYRVVGLTNyVlVacFB3U0Y5a0E0UU9oei1XVllwYzdTbE81enZiMzNyUzlxLWdidEp5Y0pxQWJWVFpYYXF3RGpNWFNuZEx4bm1nOFJPa3RsZEFPZU1OM1RMeFBXcjB4Q1Z4b0tYbWtKaGZWY1FfRDRLUjNIay1OX3d1a1l6OGtmUXVvdGtfeE5jR01aNnVKQ2VJOXNRUms4OC1kVUlVNUFTZVRRaklxWGFySlAxZw?oc=5",
-      "fonte": "Bem Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
       "id": "39ce3ed3a8310c5a5bb8",
       "titulo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento",
       "resumo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento G1",
@@ -2330,6 +2336,21 @@
       "tags": [
         "tarifa",
         "exportações"
+      ]
+    },
+    {
+      "id": "27e26aba3b6e72194632",
+      "titulo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual",
+      "resumo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual Bem Paraná",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWFLUklmNDFUbmRJTWJhb2dJZmxIWWNmUEw5NzBVZGFMRHJZZzI1TWpnU1N1d1JWVlpjUVdsWko5RFV4TXpvQ3RfU19GQ1ZIdml4SkFOYWNfYk5ncE0xM3FiWTVIeU02V2xzWjBXS0VjUkhVUXRoczdBLUpYY29nWmZsMjNiRlZjbS1OcjlBVEZIYjdDOGY0cXltN2hFSXVfNktwS09wblFIYmVGbjZKNG1haC1SSG1pNTlDOTFn0gHDAUFVX3lxTE5nSFllM0ZsTXNwRWhDa3FYRVVGLTNyVlVacFB3U0Y5a0E0UU9oei1XVllwYzdTbE81enZiMzNyUzlxLWdidEp5Y0pxQWJWVFpYYXF3RGpNWFNuZEx4bm1nOFJPa3RsZEFPZU1OM1RMeFBXcjB4Q1Z4b0tYbWtKaGZWY1FfRDRLUjNIay1OX3d1a1l6OGtmUXVvdGtfeE5jR01aNnVKQ2VJOXNRUms4OC1kVUlVNUFTZVRRaklxWGFySlAxZw?oc=5",
+      "fonte": "Bem Paraná",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
       ]
     },
     {
@@ -2674,41 +2695,6 @@
       ]
     },
     {
-      "id": "48cc22bd762f43256c1c",
-      "titulo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe",
-      "resumo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe Agência de Notícias da Indústria",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkU4RHMyemFwVy1FTjBRMlRXTUFacmhOdnl3S1pPbnhKSlFkaWdxdkJwNS1TcDI5a0lQRDI3aEdoNFlwalo2M2VBTDhsOXZvQzM3WjFNcW4yNXJsTHAzWGMyNUhhWE1SdVV2YThoejZDbFFqM0pTOGF3OWRubjY5UXkydklPb1Z3ZWo0S2E3eUJNM3I4UlRGc2MwdmI3ZEMzVVNoZnMxcXZSOUJFWkQ4UDVmMUhsOGlqdkF6UWh2ZFdaWWVYTmt6a2lGb0tUVEc5NTZsRzJFUU9ENzM4REtKVzdqQzFWdw?oc=5",
-      "fonte": "Agência de Notícias da Indústria",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "USTR",
-        "competitividade"
-      ]
-    },
-    {
-      "id": "09aabdde5b5424bae56a",
-      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
-      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
-      "fonte": "Estadão",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
       "id": "ccd1d38b8b19a576bca8",
       "titulo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados",
       "resumo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados CNN Brasil",
@@ -2759,6 +2745,41 @@
       ]
     },
     {
+      "id": "48cc22bd762f43256c1c",
+      "titulo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe",
+      "resumo": "CNI: Tarifa adicional de 25% dos EUA prejudica competitividade brasileira e ameaça exportaçõe Agência de Notícias da Indústria",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkU4RHMyemFwVy1FTjBRMlRXTUFacmhOdnl3S1pPbnhKSlFkaWdxdkJwNS1TcDI5a0lQRDI3aEdoNFlwalo2M2VBTDhsOXZvQzM3WjFNcW4yNXJsTHAzWGMyNUhhWE1SdVV2YThoejZDbFFqM0pTOGF3OWRubjY5UXkydklPb1Z3ZWo0S2E3eUJNM3I4UlRGc2MwdmI3ZEMzVVNoZnMxcXZSOUJFWkQ4UDVmMUhsOGlqdkF6UWh2ZFdaWWVYTmt6a2lGb0tUVEc5NTZsRzJFUU9ENzM4REtKVzdqQzFWdw?oc=5",
+      "fonte": "Agência de Notícias da Indústria",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "USTR",
+        "competitividade"
+      ]
+    },
+    {
+      "id": "09aabdde5b5424bae56a",
+      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
+      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
+      "fonte": "Estadão",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "exportações"
+      ]
+    },
+    {
       "id": "3df67cfbf28053cf75fb",
       "titulo": "Setores atingidos por tarifaço dos EUA terão novo plano de socorro",
       "resumo": "Setores atingidos por tarifaço dos EUA terão novo plano de socorro Agência Brasil",
@@ -2791,10 +2812,10 @@
       ]
     },
     {
-      "id": "c889321a3c4cf973c6a9",
-      "titulo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos",
-      "resumo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos G1",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzJaZUlwNTVxaDFDX3B0UEd1QW53S3ZGcUVqWUhmcnluUmpMY2JJbUw2S1pBYlNDcTc1Tzl1Vkl6UzVuTjl4UVJZcXA3cnh4Q1RXUGN0MlJhSHZNV190T0lNRFRpdnFsY2lGZEhBSVRtbW9qTE9FZHFwMjhieDBEMHBmNjlVS3Z5TVA5Y01vMENVNjY0THYzYV9kU05CTEthME96bmZ3MUFKazRpa09CcW52c3Vhby1lUThtZUtQNXRIQnNjTFJxMFFVa9IB2gFBVV95cUxQT290NzJubnNKTkdDblhTYW1PUVNWTjloUC1UbW1IUjMtYVdIZ2NZSEZYMTZHb1A0bEk0NFFQX3k2U3J1ZGFQRWhydF9tYnd6S3hEYlRBT1RpbW5WSUNsUkJVNXZiVXpwVDR4S1VCZ1ZrVVZZMjFFSndTeEE0WFR4RTZEYldpRUljYmoxTXNFa29pd1JmdXoweGFBSXMzbFVMZ2V6MnVOVmRhNU5ZSEhQR2NBUjF4eFNwVE1GbU9JOFNUbW5HU0Jic3JDWDMxY0hXcVhHQXNDaDhYUQ?oc=5",
+      "id": "6374b1b061c2aaf6a60f",
+      "titulo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes'",
+      "resumo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes' G1",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLXhwalMzbkFndEZoaEtIckVXOEFjRjBFMm9sTTNWNUNsOHg3Q1pxeVppTkZMM0xGN2l3Tm9idVYwQ1c1WlhmM2V5cFlVU3VJR0NBVUt4SHptTXdyVWVpYUw2M19MTTE2RC1WWHdYdkZ1Q3IzRDlVNGNtY1Vid0pJNjNRTHlVTEFsam9KMENWMkFXbmJHeWZlSUI5ck1zUEE5NkhVV3h5eF84d1pWVkgydWJ6UFBGREVBQ2dXWU51VGJFTG5zeGtDdlJiOVZiQXFaZnRrYnlQa3UzdENkVWhQOEdVc0RjcElNa1U2Nk9mWGZ4Qllqd1JaWTYxVE5BbUlLTjRKLUFrd9IBlgJBVV95cUxQeW1kdGNseEFWYnVPVVQ2dlI1WVlvazFZUnJSYW01d3pESldodmFHR1luNGdOYTVxdW04UWxxZE9yUEtSWXlXZFZFMkpJazhwcXdaTWZhZnJ2OWhPNG5GM0JhVm5UTTd3aHJQU2VOT3VjREsyUy1ZR3pMWmR4ZXVuYXdLTjhMa2xibUo1bEdWaFZETzAzLVI2bFdqTm96OExUUmhtNHdPUzRtNEZrZkRQMUlxWnNtS0pFMDRpeUxnM0p0ZE91R01iQ3BaOVhIN1I5ekZGbzFyVVRvcWtFSmZUZ2xLVm8zdmNoa00yUVlMWFYwYi1GRE0xM05GNklUdC1KWW5nallwN2lmLWN5TVVjVzkyVFp2Zw?oc=5",
       "fonte": "G1",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-07-16T04:00:00-03:00",
@@ -2802,8 +2823,7 @@
       "prioridade": "media",
       "foco_madeira": false,
       "tags": [
-        "tarifa",
-        "Brasil"
+        "tarifa"
       ]
     },
     {
@@ -2823,21 +2843,6 @@
       ]
     },
     {
-      "id": "6374b1b061c2aaf6a60f",
-      "titulo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes'",
-      "resumo": "Tarifaço: ministro do Meio Ambiente diz que argumentos dos EUA para justificar novas taxas são 'absolutamente improcedentes' G1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLXhwalMzbkFndEZoaEtIckVXOEFjRjBFMm9sTTNWNUNsOHg3Q1pxeVppTkZMM0xGN2l3Tm9idVYwQ1c1WlhmM2V5cFlVU3VJR0NBVUt4SHptTXdyVWVpYUw2M19MTTE2RC1WWHdYdkZ1Q3IzRDlVNGNtY1Vid0pJNjNRTHlVTEFsam9KMENWMkFXbmJHeWZlSUI5ck1zUEE5NkhVV3h5eF84d1pWVkgydWJ6UFBGREVBQ2dXWU51VGJFTG5zeGtDdlJiOVZiQXFaZnRrYnlQa3UzdENkVWhQOEdVc0RjcElNa1U2Nk9mWGZ4Qllqd1JaWTYxVE5BbUlLTjRKLUFrd9IBlgJBVV95cUxQeW1kdGNseEFWYnVPVVQ2dlI1WVlvazFZUnJSYW01d3pESldodmFHR1luNGdOYTVxdW04UWxxZE9yUEtSWXlXZFZFMkpJazhwcXdaTWZhZnJ2OWhPNG5GM0JhVm5UTTd3aHJQU2VOT3VjREsyUy1ZR3pMWmR4ZXVuYXdLTjhMa2xibUo1bEdWaFZETzAzLVI2bFdqTm96OExUUmhtNHdPUzRtNEZrZkRQMUlxWnNtS0pFMDRpeUxnM0p0ZE91R01iQ3BaOVhIN1I5ekZGbzFyVVRvcWtFSmZUZ2xLVm8zdmNoa00yUVlMWFYwYi1GRE0xM05GNklUdC1KWW5nallwN2lmLWN5TVVjVzkyVFp2Zw?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
       "id": "1763c6dd2121da15294c",
       "titulo": "Tarifas de 25%: veja produtos que serão afetados por decisão dos EUA",
       "resumo": "Tarifas de 25%: veja produtos que serão afetados por decisão dos EUA Metrópoles",
@@ -2850,6 +2855,22 @@
       "foco_madeira": false,
       "tags": [
         "tarifa"
+      ]
+    },
+    {
+      "id": "c889321a3c4cf973c6a9",
+      "titulo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos",
+      "resumo": "EUA anunciam tarifa de 25% sobre produtos brasileiros; veja itens que serão afetados ou isentos G1",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzJaZUlwNTVxaDFDX3B0UEd1QW53S3ZGcUVqWUhmcnluUmpMY2JJbUw2S1pBYlNDcTc1Tzl1Vkl6UzVuTjl4UVJZcXA3cnh4Q1RXUGN0MlJhSHZNV190T0lNRFRpdnFsY2lGZEhBSVRtbW9qTE9FZHFwMjhieDBEMHBmNjlVS3Z5TVA5Y01vMENVNjY0THYzYV9kU05CTEthME96bmZ3MUFKazRpa09CcW52c3Vhby1lUThtZUtQNXRIQnNjTFJxMFFVa9IB2gFBVV95cUxQT290NzJubnNKTkdDblhTYW1PUVNWTjloUC1UbW1IUjMtYVdIZ2NZSEZYMTZHb1A0bEk0NFFQX3k2U3J1ZGFQRWhydF9tYnd6S3hEYlRBT1RpbW5WSUNsUkJVNXZiVXpwVDR4S1VCZ1ZrVVZZMjFFSndTeEE0WFR4RTZEYldpRUljYmoxTXNFa29pd1JmdXoweGFBSXMzbFVMZ2V6MnVOVmRhNU5ZSEhQR2NBUjF4eFNwVE1GbU9JOFNUbW5HU0Jic3JDWDMxY0hXcVhHQXNDaDhYUQ?oc=5",
+      "fonte": "G1",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -3289,22 +3310,6 @@
       ]
     },
     {
-      "id": "0630687a6aff57d9cae8",
-      "titulo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil",
-      "resumo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXdHQXQ3X2JlX1RVeV94aG4weV9tT20yNTdoZlZYcGhaRnZpX2o4dHVScFkxWF8xVkpMWkNLUmNYcEJTV3lHN3o3OHo0aTBkcDF2aXJ4V0dXZFY2MW5SdHpieDQxMG41TUZZM19ReWNvczFTbGlSXzNaTi1iTHgxSEdWTzUwai14TVFsWlhocDF5d185VWRzalVXM3JKXzFGMVpxbkVNSnY3MHI5Q0ZKb0N5RXZDc1RqVElr?oc=5",
-      "fonte": "Poder360",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-07T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
       "id": "8532771acf5b37026f8b",
       "titulo": "Tarifaço: Indústria fala em complementaridade e tradição para defender país",
       "resumo": "Tarifaço: Indústria fala em complementaridade e tradição para defender país CNN Brasil",
@@ -3319,6 +3324,22 @@
         "tarifa",
         "Brasil",
         "USTR"
+      ]
+    },
+    {
+      "id": "0630687a6aff57d9cae8",
+      "titulo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil",
+      "resumo": "Saiba como foi 1º dia da audiência nos EUA sobre tarifas contra Brasil Poder360",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXdHQXQ3X2JlX1RVeV94aG4weV9tT20yNTdoZlZYcGhaRnZpX2o4dHVScFkxWF8xVkpMWkNLUmNYcEJTV3lHN3o3OHo0aTBkcDF2aXJ4V0dXZFY2MW5SdHpieDQxMG41TUZZM19ReWNvczFTbGlSXzNaTi1iTHgxSEdWTzUwai14TVFsWlhocDF5d185VWRzalVXM3JKXzFGMVpxbkVNSnY3MHI5Q0ZKb0N5RXZDc1RqVElr?oc=5",
+      "fonte": "Poder360",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-07T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -3710,102 +3731,6 @@
         "tarifa",
         "Brasil",
         "Estados Unidos"
-      ]
-    },
-    {
-      "id": "d3a969fe03d0db7d80d5",
-      "titulo": "Novo tarifaço de Trump: o que alegam os EUA, e o que responde o Brasil? Entenda em 7 pontos",
-      "resumo": "Novo tarifaço de Trump: o que alegam os EUA, e o que responde o Brasil? Entenda em 7 pontos O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXBvMWRBV3piTVo0OWxZT21pdC1MXzk0RkY1NUYtQXZLaFdyU3VpOUQ5cUVJU2xlRW5tMkxKTF9OQmltei1fOVkwWmxaZHVWclYxLXhJRF91dzRzTzlPbFlYOEE4UE1ta2hzdmdUOHEzbGw2eld5bm1wU25JSm9qbzdwWEgxc3BsZ2F5ZEFqYzNGdnNYb29nNnVBMUVRY1FrVzJrSGgzRE9XUUpXN0FTSTFjdGVwZjVkV3ZaNURHMl80dHBXSzhFSUlvT1ZlYW1aajRpeE1nd1kyVVotQTZhZtIB7wFBVV95cUxNY2tTUEU3VmRMQ2JadFQyTHVlcjdOa3M3UDlMRW1VdnVUZHBHNlZ5ZTQ5cEtRMlJPbU8tYmNaQ2lRbWlvODBtTHZGMjlqVExMMDlybGFYTHRWcWJGSEE5RkFLVE9mZTMzejFqXzA0RjJaM0I2QWVfTWFXZmdUelBwZEZHX0h2RjRIa2xqWGNhTlZRLVRIYzRIeDRBSWdHbFBnbmhHWFpObVFTQ2o4WXFYWWFpV3ByV3JRek8yMmIzbG94MmtfTHE0eTlLVm16X2lzMGxHbkhqOGtNaWRPcVZjTE5KXzUwTWJjcXg2VFAzbw?oc=5",
-      "fonte": "O GLOBO",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "cc9f0ca2642cb27fadd6",
-      "titulo": "Especialistas avaliam que, assim como no tarifaço de 2025, existe espaço para o Brasil negociar nesta nova ameaça tarifária dos EUA",
-      "resumo": "Especialistas avaliam que, assim como no tarifaço de 2025, existe espaço para o Brasil negociar nesta nova ameaça tarifária dos EUA G1",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNaGFOUlBqU296SXpwUnF1VzMxd2VQWEFocUxUZnduVlBBYTNad0pkeG9Zd0QzSWZxWDBIV1VmVEM3OGhUV2ZrMDlRbXc5Z2dWUURjREFiZWNZS0xTbWJsWlZzeno0ZC16RFZFeF9tZ1VMTlNBTXYwbVFlU190T0JXdkIyaXkxd0VLcnJZQzVmWGJOb3J5eWlRVjh5XzFFdVpLRUdwUHJpZGd0RlNBZTRYOWpzS2JmcGhGNmFnb0l4NjB0c2dlQXhhU0RwWWRrMEcteGo4VnVlc0QwZzVGMVlKS0pCaWE2VDdodXhucjZGVGlUWjJoRG56YjN3akJVNzJMMTBySnd6Mm94WmVmeWJBMnJzQlVsOVdzbXpv0gGqAkFVX3lxTE9Ndkd1Yy14dGs4djdtTjVvdmw2SDB3ellsSFpyaVFZbXFvZlpobFJUTk9GTkl3M2JfM0F4Qk1mZkw5M21SRkd1eGV5NW1vNjlsbDkwS0k5NUdRaWQ2SzN2bzJyTENVb1d3OHc3TzFnanVYekp6YlM5U19GOW5OYk5INXRraGRqMTd0U0k3Q1JNMk04WWxhQWhHeGJEQmpzd2ZpdHMwcVkwLUJzU29pY29xTEw0VHc0WDZENWZuT0Jhem9EY3NRSHVtN1hCZDMwbm5rYkF5eTdDb0FlQ21wU1g3c2kxLVFZcDNCRldmMTdGYUc1amd4ZWoxUDd0amtSbGNoZXVhVVFaVVRnd3dHM29wWnZ6Z0d6eFdIV3hZLVdGREctY0IwSjI2RVE?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "04ce008ea9e66eb80c4c",
-      "titulo": "EUA apontam pecuária e exploração de madeira como motores do desmatamento, mas isentam produtos do tarifaço",
-      "resumo": "EUA apontam pecuária e exploração de madeira como motores do desmatamento, mas isentam produtos do tarifaço G1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQnJvaEs4UWxBb1hEZjNHOURiajVRYkpUUWdJUmRPUmdrell2UlFlTHhCQWFPbWVqa1hCV3VhU3lvWUlLNnRkbkZQVWNmTmk5TFdjY2V2ODhjbEJ5REFyYndWNnNCUW9DSnVZZlZ0UC1MdGpfUlhRYTRZVmctTVdRNVFYSUJYM3M1cmhUSVZja2tPNjMtZFFTZXV4cnEtNGt0ejJRcUw2dWJBQ05uZlN3QnNnX2tnUGRzb2VJ0gHKAUFVX3lxTE80MXRkS093eFgwbWdPYXRVSXF2NDJRZkJ4S0h6NUt5b2V0ajZUNkZHUEFDUmp0VWpfdkgtb21oRVlDMzJEREJoTEpUZm1XLXQxUVJrMTRZNmExV0NKZlJoQk5SOU9hVEhPcHlCWkdQajBLVjg3djhBUHItdHJYRVlJQTllZzJsc0hCbll5OGd5Z3pYNG4yRU80ajJRZ0lSbnAzWUZhQW5WVnNjMExtTU84ZDBCWjF3NEs4VWNQVUVPeTdUSXhfRjhRckE?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "media",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "madeira"
-      ]
-    },
-    {
-      "id": "8d6581690de0ee5575df",
-      "titulo": "Máquinas, calçados, plástico, madeira e setor pesqueiro podem ser os mais afetados por tarifa de 25% dos EUA",
-      "resumo": "Máquinas, calçados, plástico, madeira e setor pesqueiro podem ser os mais afetados por tarifa de 25% dos EUA Folha BV",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUkp1WlY4dk1fMXZYOHR4Vl95TGNfVnprdzlub001dC1vTXlXQ1p5OXNiN2h2SVpoTzN4YVBsNDlpOGV6MGs3eFBvNnUtb2MwQ3RaYXl5eGZzdENtb1NSWWVHYVJhVENXSnlxa25BaS0zNWtEZnpzQWlDaXlxaVZacjJrRmRsZl9qbDhiSk9VUDk2YndzSjkySjV3bVg2di12VVFCUklSdUNodmJSanpmeENNeGNpOUZKRWUwaHRDS1ZOeE8zdTBEU2hBeHdmMzJuOWlFS240bHBBdw?oc=5",
-      "fonte": "Folha BV",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "media",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "madeira"
-      ]
-    },
-    {
-      "id": "db64a7b31e6948197afc",
-      "titulo": "EUA isentam carne e madeira de tarifa apesar de críticas ao desmate",
-      "resumo": "EUA isentam carne e madeira de tarifa apesar de críticas ao desmate G1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQnJvaEs4UWxBb1hEZjNHOURiajVRYkpUUWdJUmRPUmdrell2UlFlTHhCQWFPbWVqa1hCV3VhU3lvWUlLNnRkbkZQVWNmTmk5TFdjY2V2ODhjbEJ5REFyYndWNnNCUW9DSnVZZlZ0UC1MdGpfUlhRYTRZVmctTVdRNVFYSUJYM3M1cmhUSVZja2tPNjMtZFFTZXV4cnEtNGt0ejJRcUw2dWJBQ05uZlN3QnNnX2tnUGRzb2VJ?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "media",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "madeira"
-      ]
-    },
-    {
-      "id": "32a8fa5dc23b6f988072",
-      "titulo": "Tarifa de 25% dos EUA pode afetar US$ 15 bi em exportações, diz Amcham",
-      "resumo": "Tarifa de 25% dos EUA pode afetar US$ 15 bi em exportações, diz Amcham Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1R6dlp3c3F0RURrd1BHZENhaVVuU0tQRVZXa2J4cE9jUi1XNl9sNDdTc3Nzc0ZEeW1PdmJucWxfSVJsd0dvNzlNVi1LR1ZkUnBNWm4yRG94Vlp5aXN3WEFfRWdESDliMjdCZElMTjFycVBKSHgxcGVEMUhRdEt2SnJ4Q2MzQ0M4STY3RGtUZXcydmxDazhNQlY0dkQ2LWh4QnhtN2NIU1hYUVRidjhPZkNJSVBPUG9L?oc=5",
-      "fonte": "Congresso em Foco",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "baixa",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "exportações"
       ]
     }
   ]
