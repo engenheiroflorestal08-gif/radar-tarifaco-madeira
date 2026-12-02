@@ -1,76 +1,13 @@
 {
   "metadata": {
-    "atualizado_em": "2026-11-30T20:05:11.057302-03:00",
+    "atualizado_em": "2026-12-02T04:29:34.940874-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 174,
-    "falhas_de_coleta": [
-      "MDIC - Informativos de Comércio Exterior: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/comercio-exterior/estatisticas/informativos/RSS (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
-      "MDIC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/noticias (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
-    ]
+    "novos_itens_encontrados": 205,
+    "falhas_de_coleta": []
   },
   "noticias": [
-    {
-      "id": "38caf795bffc31888e1d",
-      "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-30T20:04:22.640023-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "ee8a140c9fc30264e204",
-      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-30T20:04:22.636014-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "737d1160a7ef1cf939c8",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-30T20:04:22.633510-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "cc32c6098bfbaf83c63c",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-30T20:04:22.630873-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
     {
       "id": "e3b5f88baea9eff91cb4",
       "titulo": "Nota sobre as tarifas dos Estados Unidos para aeronaves e açúcar brasileiro",
@@ -78,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/nota-sobre-as-tarifas-dos-estados-unidos-para-aeronaves-e-acucar-brasileiro",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:10.486530-03:00",
+      "data_publicacao": "2026-12-02T04:29:34.901380-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -96,7 +33,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:10.443446-03:00",
+      "data_publicacao": "2026-12-02T04:29:34.827359-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -114,13 +51,73 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-11-29T15:27:10.425929-03:00",
+      "data_publicacao": "2026-12-02T04:29:34.797894-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
       "tags": [
         "USTR",
         "MDIC"
+      ]
+    },
+    {
+      "id": "38caf795bffc31888e1d",
+      "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/october/ambassador-greer-highlights-success-president-trumps-trade-program-fueling-americas-industrial",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-02T04:29:34.310642-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "ee8a140c9fc30264e204",
+      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-02T04:29:34.306161-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "737d1160a7ef1cf939c8",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-02T04:29:34.303542-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "cc32c6098bfbaf83c63c",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-02T04:29:34.300766-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
       ]
     },
     {
@@ -2256,6 +2253,22 @@
       ]
     },
     {
+      "id": "f23f6ed58fb03e3c14e3",
+      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
+      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas vermelho.org.br",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
+      "fonte": "vermelho.org.br",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "046ad079ae87862f2e1f",
       "titulo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep",
       "resumo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep CNN Brasil",
@@ -2270,22 +2283,6 @@
         "tarifa",
         "Brasil",
         "exportações"
-      ]
-    },
-    {
-      "id": "f23f6ed58fb03e3c14e3",
-      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
-      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas Vermelho",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
-      "fonte": "Vermelho",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
@@ -2695,6 +2692,23 @@
       ]
     },
     {
+      "id": "09aabdde5b5424bae56a",
+      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
+      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
+      "fonte": "Estadão",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-16T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "exportações"
+      ]
+    },
+    {
       "id": "ccd1d38b8b19a576bca8",
       "titulo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados",
       "resumo": "Amcham explica impacto do tarifaço dos EUA e cita setores afetados CNN Brasil",
@@ -2760,23 +2774,6 @@
         "Brasil",
         "USTR",
         "competitividade"
-      ]
-    },
-    {
-      "id": "09aabdde5b5424bae56a",
-      "titulo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto",
-      "resumo": "Novo tarifaço de Trump afeta 25% das exportações do Brasil para os EUA, aponta estudo; veja impacto Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHlvMlV1b1BRcFlIUG9SNnJCQk1DeHY4LXpvR244WjgzV3ZrTk1DX3lfMzJrUFZ4bkE0akVmZi15aTVCdFlzS2lNQ3d5LS1sTTJGUzUwZmFOUFc0REFDOVJxUDBJbXlXMlQ5ZldlUE1HbU9VQWZiYlVWaVFNbTdGd2lZRzE4RFdGbTRvSmNjcVhYenlmOUFXeDdhT1lKUXA4OHlFTFJqVkxiNU51WkpWQjhER2RiQ3ZPdUgzT2NhQkNVY3N60gHKAUFVX3lxTE12YWw2YUtJQzdIZnp6YlhQd3FyNHRJZk5BYklMeXpqM3ZmSEdiYnlNUE9EeGMxcXpibGljbDNfMGQtMFNkS0VsUmpWbWl5NEhEQnJOX3FJVXZOejhtd25aaGZpRWR2TW9XY2R1R2xDOXpIbm9UZmkza1hMX25jeVhqWUYxNWtzN21OeUlKSGpydzZyR05kcDBHMjJUQVdVM1dOR2JzN25YdURtVkhLaDd1RjV6ODNTSUYzLVAwcllVaFYxTEYzeDZiMWc?oc=5",
-      "fonte": "Estadão",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-16T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
       ]
     },
     {
@@ -2983,10 +2980,10 @@
       ]
     },
     {
-      "id": "2b14f711e4aee718a6a6",
+      "id": "a3010261f2d2494b4166",
       "titulo": "Tarifa dos EUA ameaça negócios da indústria madeireira brasileira",
       "resumo": "Tarifa dos EUA ameaça negócios da indústria madeireira brasileira TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenMtcjduTnY3bEVtSGNQSUM4YzJ1Z2dPOGF3X1pvVlQtNHZhWHg0R3Q0Ymo5SVBuRUJJMnV1NTItQklxam16ZEJMbUV3dTh0SjVyQWZIeVRyT2dxbzdYT0NIM0gxajByVkY5R2hFbnh3clRVOWRRRlYtNnhYZzM1SmhEbzZmVGxwMGlKNjBCOU1jbkNQVFpUSHE2T1VJMEZtUlhUSnVhX1pRMDdDdkJHRl9n?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOODhCc2V5TEJzRmxLN3kxNkFPNE83MU5WN0lJRC0wNVVTQXE1ZEE4ajhXRzd1cWhtekRqZHRXM3RFSk5PSzBMeXJ0eElvbWp5Nm4zbVU3X2VSYVVZYXVnaWNtazFUMEVDTUJydElVTzV4Szh6Mlc3NkhjT0VocUlZR05xMTBobG9vazJ6UXlVMFUtX2RoLWpVaGt6YXhDTnVvTUJRQ3d3SkFNajd5eGN2MG9nNldhN3dzSFdEWkszdF9lSDk2aWRjTVdBOA?oc=5",
       "fonte": "TV Sim Brasil",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-07-15T04:00:00-03:00",
@@ -3714,23 +3711,6 @@
       "tags": [
         "madeira",
         "exportações"
-      ]
-    },
-    {
-      "id": "a8b530d4faa7b0877cbc",
-      "titulo": "Com risco de novas tarifas dos Estados Unidos ao Brasil, Fiep demonstra preocupação com setor madeireiro do Paraná",
-      "resumo": "Com risco de novas tarifas dos Estados Unidos ao Brasil, Fiep demonstra preocupação com setor madeireiro do Paraná CBN Curitiba",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYVJXTWRpcmtqU3JVX3BtaVh2Rm8wS2JKWlhkelpQc2ZyZ3JubVBiY0llNkJZNk40aTRYREMzRkh4dHlJVVNqUTk2MUJFRENDNXNxdlExLXUwQ1hyd0lTbktaSEVUdTVCZ1hJX0xDVWpKaDE1enY4Z3A2Zm9DemZOcWxiVmtrbVE3aHhmTVkxZUpCQk10ei0xZmhjX3g2WC1SWjZJQlloUWhaWFdtRDdVTGlMRjZkdVJEM2I4dEl6M3VONzAzXzE0eHI2dXpZTDBnSjdQVTFxLWctNTd5RlFaSVRYX04?oc=5",
-      "fonte": "CBN Curitiba",
-      "tipo_fonte": "Setorial",
-      "data_publicacao": "2026-06-04T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "alta",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "Estados Unidos"
       ]
     }
   ]
