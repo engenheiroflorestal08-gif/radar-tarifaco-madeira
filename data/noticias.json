@@ -1,13 +1,92 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-06T15:27:39.708139-03:00",
+    "atualizado_em": "2026-12-07T20:30:58.779557-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 234,
+    "novos_itens_encontrados": 238,
     "falhas_de_coleta": []
   },
   "noticias": [
+    {
+      "id": "b79c9ba0505aceaf3f55",
+      "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC)",
+      "resumo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC) Move Brasil Nova Estratégia BIM BR Brasil Mais Produtivo Conselho Nacional de Fertilizantes e Nutrição de Plantas (CONFERT) Construa Brasil Depreciação Acelerada Observatório do Comércio Eletrônico Comércio e Serviços Inovação e Transformação Digital Ex-Tarifário Processo Produtivo Básico (PPB) Setor Automotivo Setor Naval Regime Especial…",
+      "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-07T20:30:58.729472-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "USTR",
+        "MDIC"
+      ]
+    },
+    {
+      "id": "48c70d3651f0dd306c99",
+      "titulo": "Secretaria-Executiva",
+      "resumo": "Secretaria-Executiva Câmara de Comércio Exterior (Camex) Conselho Nacional de Desenvolvimento Industrial (CNDI) Conselho Nacional das Zonas de Processamento de Exportação (CZPE)",
+      "url": "https://www.gov.br/mdic/pt-br/composicao/se",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-07T20:30:58.715368-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR",
+        "MDIC"
+      ]
+    },
+    {
+      "id": "ee8a140c9fc30264e204",
+      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-07T20:30:58.357082-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "737d1160a7ef1cf939c8",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-07T20:30:58.355856-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "cc32c6098bfbaf83c63c",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-07T20:30:58.354419-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
     {
       "id": "efea31975a8223b27df3",
       "titulo": "Decreto regulamenta programa que amplia competitividade da indústria química brasileira",
@@ -27,40 +106,6 @@
       ]
     },
     {
-      "id": "b79c9ba0505aceaf3f55",
-      "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC)",
-      "resumo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC) Move Brasil Nova Estratégia BIM BR Brasil Mais Produtivo Conselho Nacional de Fertilizantes e Nutrição de Plantas (CONFERT) Construa Brasil Depreciação Acelerada Observatório do Comércio Eletrônico Comércio e Serviços Inovação e Transformação Digital Ex-Tarifário Processo Produtivo Básico (PPB) Setor Automotivo Setor Naval Regime Especial…",
-      "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
-      "fonte": "MDIC",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-06T15:27:39.640478-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "USTR",
-        "MDIC"
-      ]
-    },
-    {
-      "id": "48c70d3651f0dd306c99",
-      "titulo": "Secretaria-Executiva",
-      "resumo": "Secretaria-Executiva Câmara de Comércio Exterior (Camex) Conselho Nacional de Desenvolvimento Industrial (CNDI) Conselho Nacional das Zonas de Processamento de Exportação (CZPE)",
-      "url": "https://www.gov.br/mdic/pt-br/composicao/se",
-      "fonte": "MDIC",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-06T15:27:39.621399-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR",
-        "MDIC"
-      ]
-    },
-    {
       "id": "38caf795bffc31888e1d",
       "titulo": "Ambassador Greer Highlights the Success of President Trump’s Trade Program in Fueling America’s Industrial Resurgence While Touring Utah Plants",
       "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
@@ -68,51 +113,6 @@
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
       "data_publicacao": "2026-12-06T15:27:39.262105-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "ee8a140c9fc30264e204",
-      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-06T15:27:39.258955-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "737d1160a7ef1cf939c8",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-06T15:27:39.257150-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "cc32c6098bfbaf83c63c",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-06T15:27:39.254976-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -2271,22 +2271,6 @@
       ]
     },
     {
-      "id": "f23f6ed58fb03e3c14e3",
-      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
-      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas Vermelho",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
-      "fonte": "Vermelho",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
       "id": "046ad079ae87862f2e1f",
       "titulo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep",
       "resumo": "Novo tarifaço dos EUA afeta 75% das exportações do Paraná, diz Fiep CNN Brasil",
@@ -2301,6 +2285,22 @@
         "tarifa",
         "Brasil",
         "exportações"
+      ]
+    },
+    {
+      "id": "f23f6ed58fb03e3c14e3",
+      "titulo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas",
+      "resumo": "Brasil rebate os EUA com dados e prova que tarifas são infundadas Vermelho",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1E1QmZOWjNsQTUtck90TFFITWlIM0ZkbU96a0hOYVRZd0VIeE5sMDc1RXRQRG92bWJKNXIzZnZSVGF5QzBDak51cjFmZ0dUb3pYV0JELXJELU9jRXU2cHVGU1llNFZCT1plaHFxdXM3c3NGTXNnU3ZpR2RSemVPMEI5enduNGtqbDNiR3d6YjY5d0JUVUN5b0p2bDRrUll0NmVF?oc=5",
+      "fonte": "Vermelho",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
