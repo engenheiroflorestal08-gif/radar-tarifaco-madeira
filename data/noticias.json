@@ -1,13 +1,47 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-07T20:30:58.779557-03:00",
+    "atualizado_em": "2026-12-08T18:41:21.781226-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 238,
+    "novos_itens_encontrados": 242,
     "falhas_de_coleta": []
   },
   "noticias": [
+    {
+      "id": "b7ce86d71abd869dc480",
+      "titulo": "NOVA INDUSTRIA BRASIL",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://www.gov.br/mdic/@@search?SearchableText=NOVA INDUSTRIA BRASIL",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-08T18:41:21.740774-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "Brasil",
+        "USTR",
+        "MDIC"
+      ]
+    },
+    {
+      "id": "ee596f84c9dc0d1f80e8",
+      "titulo": "Centrais de Conteúdo",
+      "resumo": "Centrais de Conteúdo Áudios Imagens Publicações Realizações MDIC Cartilha de Emendas Parlamentares do MDIC Logomarcas Carta MRE-VPR Tabela de produtos - Brasil Soberano Selecionadas Elas Exportam - 5ª edição Documentos das Reuniões Ministeriais do BRICS Regulação do Carro Sustentável Encontro de Novos Prefeitos e Prefeitas (ENPP) Normalização da Bioindústria Elementos para uma Estratégia Nacional de Implementação de…",
+      "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
+      "fonte": "MDIC",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-08T18:41:21.697505-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "Brasil",
+        "USTR",
+        "MDIC"
+      ]
+    },
     {
       "id": "b79c9ba0505aceaf3f55",
       "titulo": "Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços (SDIC)",
@@ -15,7 +49,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-07T20:30:58.729472-03:00",
+      "data_publicacao": "2026-12-08T18:41:21.669873-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -33,7 +67,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-07T20:30:58.715368-03:00",
+      "data_publicacao": "2026-12-08T18:41:21.638585-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -49,7 +83,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-07T20:30:58.357082-03:00",
+      "data_publicacao": "2026-12-08T18:41:21.109550-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -64,7 +98,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-07T20:30:58.355856-03:00",
+      "data_publicacao": "2026-12-08T18:41:21.106877-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -79,7 +113,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-07T20:30:58.354419-03:00",
+      "data_publicacao": "2026-12-08T18:41:21.104050-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
