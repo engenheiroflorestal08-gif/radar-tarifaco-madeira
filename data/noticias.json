@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-10T23:59:27.441226-03:00",
+    "atualizado_em": "2026-12-11T23:59:45.920074-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 237,
+    "novos_itens_encontrados": 234,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/brasil-mais-produtivo-registra-ganhos-de-ate-32-na-produtividade-industrial",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:27.413578-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.883922-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:27.380968-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.838693-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -49,7 +49,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:27.360769-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.811500-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -67,7 +67,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:27.338885-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.781917-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -83,7 +83,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:26.906764-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.259507-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -98,7 +98,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:26.904777-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.256347-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -113,7 +113,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-10T23:59:26.902558-03:00",
+      "data_publicacao": "2026-12-11T23:59:45.253530-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -1533,6 +1533,23 @@
       "tags": [
         "tarifa",
         "Brasil"
+      ]
+    },
+    {
+      "id": "f202519629bd017b6c24",
+      "titulo": "Nova tarifa eleva pressão sobre móveis brasileiros nos Estados Unidos",
+      "resumo": "Nova tarifa eleva pressão sobre móveis brasileiros nos Estados Unidos Móveis de Valor",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGdxRE91bkhWUzRaWWFoUVJHWjdrUkxHZlNtV1RmS0RlQWVsR2hGaU5zTm5iUHMyaFFSQTBCVU1mMDIzOGtOZWpkRjdEQTJOdkZaZ1Nid3hmZGpPdFdxbklVdGZkRmlpOS1pUXFmdTM5ek05dklLTktkQkhjaDBzRkNJU1FVa2RweExlUXlVQmY4TnZreERBd0psV2ttOFozQmNSRjVCNHlxZw?oc=5",
+      "fonte": "Móveis de Valor",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-24T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil",
+        "Estados Unidos"
       ]
     },
     {
