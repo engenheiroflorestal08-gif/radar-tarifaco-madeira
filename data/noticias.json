@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-11T23:59:45.920074-03:00",
+    "atualizado_em": "2026-12-12T22:45:01.655622-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 234,
+    "novos_itens_encontrados": 230,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/brasil-mais-produtivo-registra-ganhos-de-ate-32-na-produtividade-industrial",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.883922-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.635034-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.838693-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.610605-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -49,7 +49,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.811500-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.595304-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -67,7 +67,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.781917-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.578578-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -83,7 +83,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.259507-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.166559-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -98,7 +98,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.256347-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.164481-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -113,7 +113,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-11T23:59:45.253530-03:00",
+      "data_publicacao": "2026-12-12T22:45:01.162597-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -3360,22 +3360,6 @@
       ]
     },
     {
-      "id": "df2503760190e291bf38",
-      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
-      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
-      "fonte": "SBT News",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-08T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
       "id": "7099bc69df1da59f9de1",
       "titulo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas",
       "resumo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas CNN Brasil",
@@ -3390,6 +3374,22 @@
         "tarifa",
         "Brasil",
         "exportações"
+      ]
+    },
+    {
+      "id": "df2503760190e291bf38",
+      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
+      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
+      "fonte": "SBT News",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-08T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -3730,40 +3730,6 @@
         "tarifa",
         "Brasil",
         "Estados Unidos",
-        "exportações"
-      ]
-    },
-    {
-      "id": "19605ca71634986fb624",
-      "titulo": "Nova taxação proposta pelos EUA pode impactar um terço das exportações brasileiras com tarifas de até 37,5%, projeta CNI",
-      "resumo": "Nova taxação proposta pelos EUA pode impactar um terço das exportações brasileiras com tarifas de até 37,5%, projeta CNI G1",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMzRLN1pnWHFjR1dUZ0NrNHlicDVJb3BFVVlVZGVnNHYtcVZGVjdXS3ZlZFNhQmlUa1VnaHVhdXhnQ3A0NjdkaXlOdzFCeWpQZVBHeUt4VWxqaE9INGh6bWM3VDVOVXRPd1BpVFFtMU5ucUZqSUE1dnpWR1dLQmJwVWFhNmZiRkxVa1hWWG43WXdrWU1wYjM1SUs1WlFRc1hUN3pPdEJYZDdUMElnd0VNQl90TzhCVXM5VFhBMzhjTmRleUZsT3JzaUNFaHVqMnNXSGtQc0thWURTY1BCdXd5c0k3cy1QTkNwUHVFMHFUdkE5bkFXTTA1TnpFYjNTTGI2dHVwUWI3S0tpRmvSAZoCQVVfeXFMTWMxbVY3eWNYeEE5M1dVVnA3V19qQWhqMlBJYzVST0VfeGxjRVI3TG5NYjR3ZmgtQ1R0dmNEVEtFcDFGOG5xOS1MNjJLVHJyOHgtRURSMjV5Zk9DMzFqSG9hUmswTkFKb0dEVHJ0TXpac01TRDBQbTV0TkkxV2lqVU10T3F2RW94TXR4VHk2Q0psZFZ6bW9Lc1JWV3FPRzJsZHRUYlFoM0lib0NzbjJfSS1JWTFVTHM0Z0pHUVJ1Y3lkbng3RWhEdlhtSk0wdGhFTGZRODBvYWVkN3Rxem1PUEl5RWRPV240Ym5NMGVuLTBHcFc4b3hYQW9Bbm1RckpzUUN3TU40SXY4MjNfaVo4QWlxSVdWQm9XcFVn?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-15T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "exportações"
-      ]
-    },
-    {
-      "id": "c654df240ed6a84d4a67",
-      "titulo": "Novo tarifaço pode impactar um terço das exportações brasileiras, diz CNI",
-      "resumo": "Novo tarifaço pode impactar um terço das exportações brasileiras, diz CNI CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2VXbm5sMkV1WENkeWt6TlBfRHBrV3RHTWJsNjl6azdPRDNoZWZMdHZ1cGplTWpuZUlWdU12Qm9zTzFEay0xUjIwc0h0QUtCdGxmZGFXVHNCaVZ4dzk4bkw2TW41QzJnM3V0R2dSekRpSHlNdHpJQmtERmpTSXAtV0lhczNIOWY2ZWFvWEZMVl9HSmwyQVZ0Q0VMZFI1SWFpMjFwSDQxUEZkc25heFAzbmM2WkhFTWRRRmtDSTlGZ0JIODZueEZmNEhwaw?oc=5",
-      "fonte": "CNN Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-15T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil",
         "exportações"
       ]
     }
