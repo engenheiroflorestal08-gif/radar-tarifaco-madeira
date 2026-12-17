@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-16T16:45:05.733016-03:00",
+    "atualizado_em": "2026-12-17T13:13:09.929270-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 225,
+    "novos_itens_encontrados": 228,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.689395-03:00",
+      "data_publicacao": "2026-12-17T13:13:09.874214-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.674527-03:00",
+      "data_publicacao": "2026-12-17T13:13:09.855077-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.658748-03:00",
+      "data_publicacao": "2026-12-17T13:13:09.834207-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -60,28 +60,13 @@
       ]
     },
     {
-      "id": "ee8a140c9fc30264e204",
-      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.252640-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
       "id": "737d1160a7ef1cf939c8",
       "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
       "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.250821-03:00",
+      "data_publicacao": "2026-12-17T13:13:09.469376-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -96,7 +81,22 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-16T16:45:05.249299-03:00",
+      "data_publicacao": "2026-12-17T13:13:09.466884-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "ee8a140c9fc30264e204",
+      "titulo": "United States and Mexico Announce Memorandum of Understanding at Industrias Tecnos Facility",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-and-mexico-announce-memorandum-understanding-industrias-tecnos-facility",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-16T16:45:05.252640-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -3665,38 +3665,6 @@
       "foco_madeira": false,
       "tags": [
         "tarifa"
-      ]
-    },
-    {
-      "id": "a95680e8620507fbe19d",
-      "titulo": "Tarifaço de Trump: empresas dos EUA afirmam que Brasil é insubstituível e tentam barrar taxa de 25%",
-      "resumo": "Tarifaço de Trump: empresas dos EUA afirmam que Brasil é insubstituível e tentam barrar taxa de 25% G1",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOHNVaGpraVljcVlObnNBeWVQZ1VJYVRYd1RrWm52UVMtVU1sZFN6OXpIUnBnWHVSQ1dsV0xmRTVoUlRfdXU4U3lobXpROXpJZENsZ2VmQXJReDlwNE9FMExzcDJrbDJCbm1hXzBtUTRNSzNIUm1JYkdnNV9oQkpVSDVIN2RyVzc3bzh4VFByNnZPWDBWeTVyQzByNnNnSFZ6M1BwZHc0bTBhNHdQV0FNZHVzbkFjN2xyaUhoNUlFdll1YlZGNXFrUjFlWVUzV29oVlhOZXZYa3B3aEdycGVma3BkTnQyWWdCRnJZMkIxYUXSAf8BQVVfeXFMTW9kVHN3a0tjSFp0a21TcFBCQ0dEVkc4aUM0TGpHUjh5M1RaWGJwa2p1cmIwcklkcmpPZ0tGUjhlYnM2MUQ4bWt4dXhVZ3RVZjhaVWE5V3plOVZlVDhLZGhzX2hkaDNZcXBSZzY1emRHR1dVQ2NxTDZEUjY3WXVTZ0ZBWXNqNnJxcDZkMW14SlVweEEyMFVlSFl1OFZWalBkTUhyVDJFZHFycGhDa3IzQzZVeGZHY0pmbFNlMHpfR3JKcC1YOUFvY3BMc0hsRUhRSDc4d2lDUENhTDJVUS1uVVVVWHZYWlZybE1HbDJsc0d0ekE4UlNnNDJ1cHE0bGhB?oc=5",
-      "fonte": "G1",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-20T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "d1deb5f08e989998fd36",
-      "titulo": "Nem Trump convence o mercado: empresas dos EUA afirmam que o Brasil não tem substituto, pressionam Washington contra a tarifa de 25% e alertam que a medida pode elevar preços, provocar demissões, atrasar obras e prejudicar setores que depe…",
-      "resumo": "Nem Trump convence o mercado: empresas dos EUA afirmam que o Brasil não tem substituto, pressionam Washington contra a tarifa de 25% e alertam que a medida pode elevar preços, provocar demissões, atrasar obras e prejudicar setores que dependem CPG Click Petróleo e Gás",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTF5Z3BVRGJ5eXF5ZVZYNmlqLUhJMGpYN05KdTlkRkRBZVozeFVtRkpvZUVLY3piSDZOX18tSmtNNnAxQ0lkTWs2czVhZVV3emJYS1Y3QWx1Z0p3TklIbE9JTTVfMkFrU0VjWGhsQUpqVG12X3FGTkZ4Zmoxal92QWxkNVRnQmZYcEpEaXE0WklnNWM?oc=5",
-      "fonte": "CPG Click Petróleo e Gás",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-06-20T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     }
   ]
