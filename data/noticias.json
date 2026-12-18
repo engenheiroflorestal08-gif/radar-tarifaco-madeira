@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-17T13:13:09.929270-03:00",
+    "atualizado_em": "2026-12-18T13:01:28.292762-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 228,
+    "novos_itens_encontrados": 226,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-17T13:13:09.874214-03:00",
+      "data_publicacao": "2026-12-18T13:01:28.239280-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-17T13:13:09.855077-03:00",
+      "data_publicacao": "2026-12-18T13:01:28.220887-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-17T13:13:09.834207-03:00",
+      "data_publicacao": "2026-12-18T13:01:28.201168-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -66,7 +66,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-17T13:13:09.469376-03:00",
+      "data_publicacao": "2026-12-18T13:01:27.709286-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -81,7 +81,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-17T13:13:09.466884-03:00",
+      "data_publicacao": "2026-12-18T13:01:27.706696-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -1617,6 +1617,22 @@
       ]
     },
     {
+      "id": "278c274a632657e1142e",
+      "titulo": "EUA confirmam mais um tarifaço, agora de 12,5%, sobre produtos brasileiros",
+      "resumo": "EUA confirmam mais um tarifaço, agora de 12,5%, sobre produtos brasileiros CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOam5ZNkRTanhVeDlvWC13cDRzWGxjcTNqTFdFYjFzdDVNVS12cHJlNUFYanZrU3FFLUFYWFJwSWJyS2lwYW1YeG5NR3JiaEVJUkVpcF8zVTZ3VUhZRWwzTTdhd29yNHlweHZia2t3MVJHMDFHS3B3N0NpdjF3RXhfZ0IxX2FtZFl4azdBOV96Uk0zZjhWbDIwX3VtbmxOVWxaVDBUdXdqcFFuQXkyUHFqQ013?oc=5",
+      "fonte": "CartaCapital",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-23T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "3593de410c50bb332f92",
       "titulo": "Estados Unidos isentam 471 produtos de nova tarifa de 12,5%",
       "resumo": "Estados Unidos isentam 471 produtos de nova tarifa de 12,5% Agência Brasil",
@@ -1974,6 +1990,22 @@
       "tags": [
         "tarifa",
         "exportações"
+      ]
+    },
+    {
+      "id": "83345a120db6f2253b5c",
+      "titulo": "Trump impõe tarifa de 50% sobre produtos do Canadá às vésperas de taxas entrarem em vigor contra o Brasil",
+      "resumo": "Trump impõe tarifa de 50% sobre produtos do Canadá às vésperas de taxas entrarem em vigor contra o Brasil BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rRWZzdC1MMFNwU1JOQUlDZmk0Y2I2VW5QRVBkWFhYWUoyMnZUekMxYVhQZzhneFBjLTJ0VERKLUtydTB6ZEtxbDRyZC1SLWJXeEdWQ1NJY3lDcnEwRm1hS2Rn0gFnQVVfeXFMUEZtNGpHaHFqSGEzNTN3QV9fYmk1Zmp6TENZeGZuM2pHVHpEckJheE9vdDN2em1xYVN2N25BR2lnT3d2WnlqYWRHMnhTWGpvbHJ4dFE3RnU5VTNDWDZTRHJIanUwb2tXaw?oc=5",
+      "fonte": "BBC",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-20T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "baixa",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -3360,22 +3392,6 @@
       ]
     },
     {
-      "id": "df2503760190e291bf38",
-      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
-      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
-      "fonte": "SBT News",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-08T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
       "id": "7099bc69df1da59f9de1",
       "titulo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas",
       "resumo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas CNN Brasil",
@@ -3390,6 +3406,22 @@
         "tarifa",
         "Brasil",
         "exportações"
+      ]
+    },
+    {
+      "id": "df2503760190e291bf38",
+      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
+      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
+      "fonte": "SBT News",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-08T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
       ]
     },
     {
@@ -3419,6 +3451,22 @@
       "data_publicacao": "2026-07-07T04:00:00-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
+      "id": "3e63c643a8f9879d30be",
+      "titulo": "Audiência nos EUA reúne pressão contra tarifa de 25% sobre produtos brasileiros",
+      "resumo": "Audiência nos EUA reúne pressão contra tarifa de 25% sobre produtos brasileiros Focus Poder",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFBUMjJ0a1B6NEhhaHFzbEZXLXg2Ym1OMUVDVFhnSGRBdFJQUHdaWmpwNXFleTh1RDAyYUlHNkdkRUhyaXNIZVNaelFLUXp1N3pjSG1YWU5nNVpwYmZIQlJvelE2NVFMczRtaklOX01kRlIxRV9pZllmYV9WRDJ2S0szRS1FUm1BYngwNGJrdmZLSi1PN1drWnJjcy1ybG9ZU2tCQUZJSGc?oc=5",
+      "fonte": "Focus Poder",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-07T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
       "foco_madeira": false,
       "tags": [
         "tarifa",
