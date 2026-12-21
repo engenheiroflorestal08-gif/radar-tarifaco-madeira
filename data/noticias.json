@@ -1,46 +1,13 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-20T12:36:06.828366-03:00",
+    "atualizado_em": "2026-12-21T16:38:35.781687-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 222,
-    "falhas_de_coleta": [
-      "MDIC - Informativos de Comércio Exterior: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/comercio-exterior/estatisticas/informativos/RSS (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "MDIC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mdic/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    ]
+    "novos_itens_encontrados": 228,
+    "falhas_de_coleta": []
   },
   "noticias": [
-    {
-      "id": "737d1160a7ef1cf939c8",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-20T12:33:39.479088-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
-    {
-      "id": "cc32c6098bfbaf83c63c",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-20T12:33:39.477398-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "USTR"
-      ]
-    },
     {
       "id": "ee596f84c9dc0d1f80e8",
       "titulo": "Centrais de Conteúdo",
@@ -48,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-19T12:19:16.203977-03:00",
+      "data_publicacao": "2026-12-21T16:38:35.715482-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -65,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-19T12:19:16.180776-03:00",
+      "data_publicacao": "2026-12-21T16:38:35.692589-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -83,13 +50,43 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-19T12:19:16.156006-03:00",
+      "data_publicacao": "2026-12-21T16:38:35.667713-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
       "tags": [
         "USTR",
         "MDIC"
+      ]
+    },
+    {
+      "id": "737d1160a7ef1cf939c8",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Industrias FG",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-industrias-fg",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-21T16:38:35.241833-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
+      ]
+    },
+    {
+      "id": "cc32c6098bfbaf83c63c",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-21T16:38:35.238878-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
       ]
     },
     {
@@ -1014,9 +1011,9 @@
     {
       "id": "43095629ee37071fd40f",
       "titulo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista",
-      "resumo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista band.com.br",
+      "resumo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista Band",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3JOSW5OMGF4WElDSXlSRUxrZFV1Qk90cVlLaktQYWx2UEF3VXRUS1Z1WWRNbnpsNDdraFI0a1c3UGlIdkpROHA5Qkx4SnY0NFFNM1ZmZ1dTZ3Z6bUx6Q3ZnZEZUbVV0UVJoaWxpb1l3SXZtZUFVekFHTlQ2MnlMR1VUeF83bVR5Q0p5NTV5U3gzQ1NsQzNWckxsaVFnQQ?oc=5",
-      "fonte": "band.com.br",
+      "fonte": "Band",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-08-01T04:00:00-03:00",
       "categoria": "Política tarifária",
@@ -2292,6 +2289,22 @@
       ]
     },
     {
+      "id": "9a519201df8e321f6476",
+      "titulo": "Tarifaço dos EUA atinge só 6% das exportações de Mato Grosso; carne e ouro escapam",
+      "resumo": "Tarifaço dos EUA atinge só 6% das exportações de Mato Grosso; carne e ouro escapam GC Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUUI5WVRmR2haNjJGdVI5Z2hqYy1xQmVPaHdRNzRyTHo3MVdndzZPMVZUYjRRSnR4N0RXdFJXV08xQ2N1VVpoY25famIzNW1TTHFhX05tUTJNbUN1bmRKNlA5OFl5OFc0VWVWa19wejRmRWtDZDl2V2x3Y0FTOERqbV93LUZBcVRUWEFQSWFBekI4Q25RYjlnSFV3OG9jTUs4NFA5aVhXcTlwdC1qdEVpN3hfX19CdVUzd254VngwTFZxNlUweFM4NA?oc=5",
+      "fonte": "GC Notícias",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T11:31:30-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "exportações"
+      ]
+    },
+    {
       "id": "268d1a96c4d9347b3075",
       "titulo": "Setor florestal brasileiro monitora impacto de nova tarifa dos EUA sobre produtos de madeira",
       "resumo": "Setor florestal brasileiro monitora impacto de nova tarifa dos EUA sobre produtos de madeira Portal do Agronegócio",
@@ -2338,22 +2351,6 @@
       "tags": [
         "tarifa",
         "Brasil"
-      ]
-    },
-    {
-      "id": "9a519201df8e321f6476",
-      "titulo": "Tarifaço dos EUA atinge só 6% das exportações de Mato Grosso; carne e ouro escapam",
-      "resumo": "Tarifaço dos EUA atinge só 6% das exportações de Mato Grosso; carne e ouro escapam GC Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUUI5WVRmR2haNjJGdVI5Z2hqYy1xQmVPaHdRNzRyTHo3MVdndzZPMVZUYjRRSnR4N0RXdFJXV08xQ2N1VVpoY25famIzNW1TTHFhX05tUTJNbUN1bmRKNlA5OFl5OFc0VWVWa19wejRmRWtDZDl2V2x3Y0FTOERqbV93LUZBcVRUWEFQSWFBekI4Q25RYjlnSFV3OG9jTUs4NFA5aVhXcTlwdC1qdEVpN3hfX19CdVUzd254VngwTFZxNlUweFM4NA?oc=5",
-      "fonte": "GC Notícias",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T08:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "exportações"
       ]
     },
     {
@@ -2441,6 +2438,21 @@
       ]
     },
     {
+      "id": "59eb988bcda0561f98e6",
+      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
+      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
+      "fonte": "O GLOBO",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
+      ]
+    },
+    {
       "id": "39ce3ed3a8310c5a5bb8",
       "titulo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento",
       "resumo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento G1",
@@ -2462,21 +2474,6 @@
       "resumo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual Bem Paraná",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWFLUklmNDFUbmRJTWJhb2dJZmxIWWNmUEw5NzBVZGFMRHJZZzI1TWpnU1N1d1JWVlpjUVdsWko5RFV4TXpvQ3RfU19GQ1ZIdml4SkFOYWNfYk5ncE0xM3FiWTVIeU02V2xzWjBXS0VjUkhVUXRoczdBLUpYY29nWmZsMjNiRlZjbS1OcjlBVEZIYjdDOGY0cXltN2hFSXVfNktwS09wblFIYmVGbjZKNG1haC1SSG1pNTlDOTFn0gHDAUFVX3lxTE5nSFllM0ZsTXNwRWhDa3FYRVVGLTNyVlVacFB3U0Y5a0E0UU9oei1XVllwYzdTbE81enZiMzNyUzlxLWdidEp5Y0pxQWJWVFpYYXF3RGpNWFNuZEx4bm1nOFJPa3RsZEFPZU1OM1RMeFBXcjB4Q1Z4b0tYbWtKaGZWY1FfRDRLUjNIay1OX3d1a1l6OGtmUXVvdGtfeE5jR01aNnVKQ2VJOXNRUms4OC1kVUlVNUFTZVRRaklxWGFySlAxZw?oc=5",
       "fonte": "Bem Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
-      "id": "59eb988bcda0561f98e6",
-      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
-      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
-      "fonte": "O GLOBO",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-07-17T04:00:00-03:00",
       "categoria": "Política tarifária",
