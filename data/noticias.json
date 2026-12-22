@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-21T16:38:35.781687-03:00",
+    "atualizado_em": "2026-12-22T14:21:27.732437-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 228,
+    "novos_itens_encontrados": 226,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-21T16:38:35.715482-03:00",
+      "data_publicacao": "2026-12-22T14:21:27.651877-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-21T16:38:35.692589-03:00",
+      "data_publicacao": "2026-12-22T14:21:27.624216-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,13 +50,28 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-21T16:38:35.667713-03:00",
+      "data_publicacao": "2026-12-22T14:21:27.595215-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
       "tags": [
         "USTR",
         "MDIC"
+      ]
+    },
+    {
+      "id": "cc32c6098bfbaf83c63c",
+      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
+      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
+      "fonte": "USTR",
+      "tipo_fonte": "Oficial",
+      "data_publicacao": "2026-12-22T14:21:27.076503-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "USTR"
       ]
     },
     {
@@ -75,18 +90,20 @@
       ]
     },
     {
-      "id": "cc32c6098bfbaf83c63c",
-      "titulo": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Polygroup Industrias México",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
-      "fonte": "USTR",
-      "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-21T16:38:35.238878-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
+      "id": "0829989bc36e49c4c5c4",
+      "titulo": "Exportações americanas de madeira, papel e celulose para a UE terão impacto de US$ 3,4 bi com nova regra de antidesmatamento",
+      "resumo": "Exportações americanas de madeira, papel e celulose para a UE terão impacto de US$ 3,4 bi com nova regra de antidesmatamento CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUkpLRDhHektVTmpGYWxTTWhPbmRJTVdBRmlMTWNOOTJ4amhfek5Yam9mclVJRk45d1dsb21QaGZuQWd1d3FrOFZoNDRMdGFBZmlWdW1UZnhhejhQSXVmX1p3eTlhOTBqcHZYMGlOQjFyek9CWWdHVXpjUGxGcGNCS09taXFTTS1Pb1Y4N1VSdFk4REVheUU1eDVjellVdkpnZjQtaVpCTVpERFRXWkNTczdESXpZbnRkcGtacWp1cGNFbkY3M2NCTm1oNTI4QjAxTGV2MVZDcHBoQXdEWkF4QlhNYldCSEdBa1dNcw?oc=5",
+      "fonte": "CNN Brasil",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-12-20T13:54:18-03:00",
+      "categoria": "Indústria da madeira",
+      "prioridade": "baixa",
+      "foco_madeira": true,
       "tags": [
-        "USTR"
+        "Brasil",
+        "madeira",
+        "exportações"
       ]
     },
     {
@@ -223,6 +240,22 @@
         "Brasil",
         "USTR",
         "MDIC"
+      ]
+    },
+    {
+      "id": "ea3ee803d945fbb6635a",
+      "titulo": "Vietnã depende dos EUA para metade das exportações de madeira",
+      "resumo": "Vietnã depende dos EUA para metade das exportações de madeira Móveis de Valor",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmtabHpMZjFPeG0xVktoczlCZDhESGR3b1c4ejhFZkNoWk9EWkVQa1ZxLTFiX2oyTTBnb3dOYVJ6UkFQN1d5MkFRMWlSbUhxZEFlNXVCS3dPUFpXWjRVb2I5Wm9SYWFvdmdfSXhONjRNX0ZySWxRQU9UZGl6d3pGWWJDWlBpNmJRZlYwb2djNA?oc=5",
+      "fonte": "Móveis de Valor",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-11-19T05:00:00-03:00",
+      "categoria": "Indústria da madeira",
+      "prioridade": "baixa",
+      "foco_madeira": true,
+      "tags": [
+        "madeira",
+        "exportações"
       ]
     },
     {
@@ -1011,9 +1044,9 @@
     {
       "id": "43095629ee37071fd40f",
       "titulo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista",
-      "resumo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista Band",
+      "resumo": "Tarifaço dos EUA afeta economia do Paraná, diz especialista band.com.br",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3JOSW5OMGF4WElDSXlSRUxrZFV1Qk90cVlLaktQYWx2UEF3VXRUS1Z1WWRNbnpsNDdraFI0a1c3UGlIdkpROHA5Qkx4SnY0NFFNM1ZmZ1dTZ3Z6bUx6Q3ZnZEZUbVV0UVJoaWxpb1l3SXZtZUFVekFHTlQ2MnlMR1VUeF83bVR5Q0p5NTV5U3gzQ1NsQzNWckxsaVFnQQ?oc=5",
-      "fonte": "Band",
+      "fonte": "band.com.br",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-08-01T04:00:00-03:00",
       "categoria": "Política tarifária",
