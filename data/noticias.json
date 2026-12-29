@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-28T17:33:58.298251-03:00",
+    "atualizado_em": "2026-12-29T14:39:49.668806-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-28T17:33:58.249458-03:00",
+      "data_publicacao": "2026-12-29T14:39:49.627262-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-28T17:33:58.232878-03:00",
+      "data_publicacao": "2026-12-29T14:39:49.613147-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-28T17:33:58.214927-03:00",
+      "data_publicacao": "2026-12-29T14:39:49.597894-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -66,7 +66,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-28T17:33:57.698118-03:00",
+      "data_publicacao": "2026-12-29T14:39:49.244662-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -826,10 +826,10 @@
       ]
     },
     {
-      "id": "b7e6eacc29be5af84ece",
+      "id": "db480178189dc3ff4d8c",
       "titulo": "Brasil negocia redução das tarifas dos EUA; veja produtos já livres e os que podem ficar de fora",
       "resumo": "Brasil negocia redução das tarifas dos EUA; veja produtos já livres e os que podem ficar de fora Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjZ0aVVHb2tkODF2VWlWcG9laWFwemc2MTBJTi1tMlI2ZnJTb0pFcGRCb2doWWxYX3BqRzg4MHFrU0huaXZxWWswNnc3RWUxendZQmo3bElWaHFWUUk1YkU4ek5HODVfczB4UTE2N09rNGtla2J6c2g1WTVvd3hZS0pOa05iaWk4YjN5eVZzRThGUdIBvgJBVV95cUxObHgwR1RIcVhGVlo5RUFLYi10aXo3X0prVHg2WnZjTkhIQW10MnVKSlVlXzZRdmJEekxyTFRkdUw0TmxSWnBnazdEY2ZJX3E1NmJ1Nk1pXzBDYjkzYmx0RU94WU5uZlJ0Q3JJV3RuZ1lpSk1zWnhOZnZrQVBZTHkwbTUxQ0VpcklkN2RpdkV0SjFfUVlvcGk1b1BsVnI2MUZSbFZZSWJ2VExNeGxCQnlIdTlVZmFYY212MW1CTEhfVUhKVE9DU1FlMWYwNGNuS1NxUnpySTlxMHpVSUtuTTF2dExiUTVMdmt6bGlhaDdTbXI1YUFUR2wzRnJKUG1PNktUUUEtR3VXcVBXWHRBOUxsQXlDX24xNHVaVmc0dmlCTVBIeHlZOWo5MDdYeUh2U25LSWdOc1VIWDlqVFRNaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjZ0aVVHb2tkODF2VWlWcG9laWFwemc2MTBJTi1tMlI2ZnJTb0pFcGRCb2doWWxYX3BqRzg4MHFrU0huaXZxWWswNnc3RWUxendZQmo3bElWaHFWUUk1YkU4ek5HODVfczB4UTE2N09rNGtla2J6c2g1WTVvd3hZS0pOa05iaWk4YjN5eVZzRThGUdIBlwFBVV95cUxNMWxlNlV1ZUNYd0ZTVFRCR2lfdGttWHNrTEZjOW9TZ1dLMTlBMkJYX0w0Yzh2ejBsUHF5QzZVSmRuaHg2Q3E5RGRBT2NTcHluT1ByWUE5VWg3c3NNTEtsQ210WUwzRXNtc2ZzTERTQWJhQmhnV25xY05uMENLYnQ0dkJPYkNfVXp6c2swU2ZZRF81ZFh6NmZR?oc=5",
       "fonte": "Suno - Investimentos Inteligentes",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-09-01T04:00:00-03:00",
@@ -2503,6 +2503,21 @@
       ]
     },
     {
+      "id": "59eb988bcda0561f98e6",
+      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
+      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
+      "fonte": "O GLOBO",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
+      ]
+    },
+    {
       "id": "39ce3ed3a8310c5a5bb8",
       "titulo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento",
       "resumo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento G1",
@@ -2524,21 +2539,6 @@
       "resumo": "Tarifaço dos EUA vai afetar fortemente um setor da economia do Paraná; saiba qual Bem Paraná",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRWFLUklmNDFUbmRJTWJhb2dJZmxIWWNmUEw5NzBVZGFMRHJZZzI1TWpnU1N1d1JWVlpjUVdsWko5RFV4TXpvQ3RfU19GQ1ZIdml4SkFOYWNfYk5ncE0xM3FiWTVIeU02V2xzWjBXS0VjUkhVUXRoczdBLUpYY29nWmZsMjNiRlZjbS1OcjlBVEZIYjdDOGY0cXltN2hFSXVfNktwS09wblFIYmVGbjZKNG1haC1SSG1pNTlDOTFn0gHDAUFVX3lxTE5nSFllM0ZsTXNwRWhDa3FYRVVGLTNyVlVacFB3U0Y5a0E0UU9oei1XVllwYzdTbE81enZiMzNyUzlxLWdidEp5Y0pxQWJWVFpYYXF3RGpNWFNuZEx4bm1nOFJPa3RsZEFPZU1OM1RMeFBXcjB4Q1Z4b0tYbWtKaGZWY1FfRDRLUjNIay1OX3d1a1l6OGtmUXVvdGtfeE5jR01aNnVKQ2VJOXNRUms4OC1kVUlVNUFTZVRRaklxWGFySlAxZw?oc=5",
       "fonte": "Bem Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
-      "id": "59eb988bcda0561f98e6",
-      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
-      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
-      "fonte": "O GLOBO",
       "tipo_fonte": "Imprensa",
       "data_publicacao": "2026-07-17T04:00:00-03:00",
       "categoria": "Política tarifária",
@@ -3457,6 +3457,22 @@
       ]
     },
     {
+      "id": "df2503760190e291bf38",
+      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
+      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
+      "fonte": "SBT News",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-08T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "7099bc69df1da59f9de1",
       "titulo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas",
       "resumo": "Agronegócio brasileiro perde espaço nas exportações aos EUA com tarifas CNN Brasil",
@@ -3471,22 +3487,6 @@
         "tarifa",
         "Brasil",
         "exportações"
-      ]
-    },
-    {
-      "id": "df2503760190e291bf38",
-      "titulo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário",
-      "resumo": "Tarifaço joga Brasil ao fim da fila dos EUA, diz empresário SBT News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemRGdHN2WmFvcFppVS14dzNiRFZmVWQxUzFBRWlFNEt2WEthODdrM1JybFl1dHZIRzE5QjNDODZqcFNMaGE5WUM5dDF0dW1KR2FhNS1pVTNOUkE3ci01MzRpQjNhczM4TVB6WThwMTZ0YlA3ejBPcFlpN19HNTdPMUEtRTV2Zlk0QU1JMi1JOG5WM0pEQ1hnS245bGZTTU5IY0dQOTQ4MWtaWUh3WkVudmk0TTdsUQ?oc=5",
-      "fonte": "SBT News",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-08T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
