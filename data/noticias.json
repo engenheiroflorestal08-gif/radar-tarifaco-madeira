@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-29T14:39:49.668806-03:00",
+    "atualizado_em": "2026-12-30T17:03:43.559661-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 220,
+    "novos_itens_encontrados": 227,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-29T14:39:49.627262-03:00",
+      "data_publicacao": "2026-12-30T17:03:43.477738-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-29T14:39:49.613147-03:00",
+      "data_publicacao": "2026-12-30T17:03:43.449595-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-29T14:39:49.597894-03:00",
+      "data_publicacao": "2026-12-30T17:03:43.419193-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -66,7 +66,7 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/united-states-seeks-mexicos-review-alleged-denial-workers-rights-polygroup-industrias-mexico",
       "fonte": "USTR",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-29T14:39:49.244662-03:00",
+      "data_publicacao": "2026-12-30T17:03:43.006131-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -419,6 +419,22 @@
       "tags": [
         "Brasil",
         "madeira"
+      ]
+    },
+    {
+      "id": "4bda28e40b908818ffd2",
+      "titulo": "Tarifaço faz SC perder quase R$ 4 bilhões em exportações aos EUA em um ano, diz estudo",
+      "resumo": "Tarifaço faz SC perder quase R$ 4 bilhões em exportações aos EUA em um ano, diz estudo NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSXl3SlhYZEY3NkMxVkNXWGREN2JTYWRkak1ycEtDQ2RaQlhFMGEtODdVQlRQOVBYOVV5YS1XWnF0dW83Z3E3eGlxS3RQWHNzaDl3RzVGc0g2TTMzalBHX29tbDVfeEczbDY2SlhlSUd0eVlORFVYRVJ1NFNUeDBCdHJjSGJjVk81YmpmRE0wODRQRUpwcmNmNkE2ZGplUERpb3dzYnJwX1RGU0NTenFNRFM0c01ZRnRDZGFNUktld3NJQ1c0ZkpjeENsalNrNTZ2dkNJ?oc=5",
+      "fonte": "NSC Total",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-10-19T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "exportações"
       ]
     },
     {
@@ -2503,21 +2519,6 @@
       ]
     },
     {
-      "id": "59eb988bcda0561f98e6",
-      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
-      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
-      "fonte": "O GLOBO",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
       "id": "39ce3ed3a8310c5a5bb8",
       "titulo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento",
       "resumo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento G1",
@@ -2531,6 +2532,21 @@
       "tags": [
         "tarifa",
         "exportações"
+      ]
+    },
+    {
+      "id": "59eb988bcda0561f98e6",
+      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
+      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
+      "fonte": "O GLOBO",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
       ]
     },
     {
@@ -3645,139 +3661,6 @@
       "tags": [
         "Brasil",
         "madeira"
-      ]
-    },
-    {
-      "id": "c9977e427dbd40e19c6f",
-      "titulo": "Destaque 03/07/2026 Abimci defende setor madeireiro em audiência pública do USTR nos EUA Entidade apresentará defesa da indústria madeireira brasileira presencialmente na audiência em Washington (EUA)",
-      "resumo": "Publicação relevante identificada pelo monitoramento. Consulte a fonte para os detalhes.",
-      "url": "https://abimci.com.br/abimci-defende-setor-madeireiro-em-audiencia-publica-do-ustr-nos-eua/",
-      "fonte": "ABIMCI",
-      "tipo_fonte": "Setorial",
-      "data_publicacao": "2026-07-03T12:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "critica",
-      "foco_madeira": true,
-      "tags": [
-        "Brasil",
-        "ABIMCI",
-        "USTR"
-      ]
-    },
-    {
-      "id": "2d7c24a22d5538646b7b",
-      "titulo": "Indústria da madeira alerta para risco de novo tarifaço dos EUA e pede ação do governo brasileiro",
-      "resumo": "Indústria da madeira alerta para risco de novo tarifaço dos EUA e pede ação do governo brasileiro Canal Rural",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN05xV3JhSkpHal83ZGZvUmdLWkNydThrM3h0eURYSGVGMmcwTW5Hc3BuSFFLS2pjRVdEOW53QjMxZzZBOUVCOTJ2NHVIS2lxMUs1NDYwNnBBZTBFbGRjZm5xQ3hQbEI1WnB0aklETURSak1TelEyNnZQdEx1a1REWnB3TUJFM05mWmRjTmd0VFF2SU1NU1p2bmRJelNhUjdPVFg4ZEVjbzRNSzBmRVRHaldfbUpfVjV1T2RHZDJFX3hJRVRMUUZEVm16TDJwbGFYTnlr?oc=5",
-      "fonte": "Canal Rural",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "critica",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "madeira",
-        "USTR"
-      ]
-    },
-    {
-      "id": "f74c22202766b5d28be8",
-      "titulo": "Tarifaço dos EUA ameaça US$ 1,2 bilhão em madeira brasileira e leva indústria a Washington",
-      "resumo": "Tarifaço dos EUA ameaça US$ 1,2 bilhão em madeira brasileira e leva indústria a Washington ND Mais",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGX1ZfTWFCOFBPVFAxSWF5WUM2X2tjeEs3OUJuSktkUDRLd3pHSHpUNTZ1UV9GQkFqM3hoVXgzZUFJYTk2bUNFOEdzWDgxWldJY200cXB6VzZKVHVaMkdLdDJYRHRoZnQ4SUxDSklpZlU?oc=5",
-      "fonte": "ND Mais",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "critica",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "Brasil",
-        "madeira",
-        "USTR"
-      ]
-    },
-    {
-      "id": "fb0a4a32939124df91ca",
-      "titulo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo",
-      "resumo": "Empresários apoiadores de Bolsonaro participam de audiência dos EUA para tentar reverter tarifa articulada por Eduardo Brasil de Fato",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS0V5dnFDcEc2WXNTYkRwOG5yR25Eb0xjVmQ4ZUNRYmZxU0RBcDd1X1B6NS01Q3ZkS3RyX3hCSnRQbVVPaGllY3d1dXZDcTF6NHA5QU1aVjFSYVdxU0NBU0JMYzExN1FXeWZfMWQ2VlhLcmI0dVg3WHppUFk5aFhPMkk4NTlhRUZWTGlVNzhwTFB6UGJlVkU3ZDRsaVhENXhzZ1puMVc1Q29qRW1mblN3bWxhaWlZZHJNeGYwMFZYN05WUnB6aHlYaGlHRWJtOEJtb1JNVDhaclFabFVJcWJiNmRLZzdiejhxNjMybEhQVFVlU25P?oc=5",
-      "fonte": "Brasil de Fato",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "4cf6bcbc120120297e13",
-      "titulo": "Indústrias do Paraná vão aos EUA contra novas tarifas sobre produtos exportados",
-      "resumo": "Indústrias do Paraná vão aos EUA contra novas tarifas sobre produtos exportados Bem Paraná",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3lJV3Z3WDhXOVhEdTZaR1dsS0FvbXNHdTdoWVI3YThqQWhDYmFTbl9xM1FCTGR5RVJkNGYxZTFkRGQyMFVfdnRBZjFxcFJjVXpxNkFWX3lWQ2lCNkRxRFBXWm5xYnpHamhKdE9PLTNvaHFmU09CeDNPbThLNlZlU2xWT3pKYUx1YU1ZdEJMOEc4enB1azhpWUlzVGhEaVBiSlRFTVl5OFRCUXp2ZTd6MWwxSmJsSmgyb1dVMGo0eEh5MlF5Z2fSAcsBQVVfeXFMTXFwTVlyOFpTXzNKRl8yNXFaSVpwTmhzR1p4MDZySXVVWTZjNWFrY3ZWY2hlRUgxSjNBUG5vREtVWEp0X195ZDNsaHB1SmtxVXEyQWJFNWczbzFiTGZyd0ptdVFjWXY4a0gzN1lDVUdWZ0ViS21FUENvY25xNjFTTUl4Y0tJb0R4b01HN0JacVF1YWpGNHhwMDVuc2lSb3dOcU5KcGllZ01kQlhvbU4wc1ZtNmdPLXJjb3NDeWozemVGMTZXbGRBbHdPZUk?oc=5",
-      "fonte": "Bem Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "USTR"
-      ]
-    },
-    {
-      "id": "d8705e2924f1ad589823",
-      "titulo": "Tarifa dos EUA ameaça exportações do Paraná; café, madeira e tilápia estão na lista",
-      "resumo": "Tarifa dos EUA ameaça exportações do Paraná; café, madeira e tilápia estão na lista Gazeta do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUDM3aGJtLVk3dnBxSDAyWC1HZGNiNzBlWFBCVk5LTUd3RzU1ZWJpV0hpd2xGaTdTVmZXd2tEZGVXdU04bXVKR2FMZW5paXlzNXQ1dXhDRm9JdHlwTVp3VnNKRmNuS1I1c2FIdE9XUUR1aHJnYzRiWkR0U3hyRE5Rem8wenRFSHlnbjd2UE9PdXA?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "media",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "madeira",
-        "exportações"
-      ]
-    },
-    {
-      "id": "06a3b884803ca7b89e1c",
-      "titulo": "Tarifa de 25% dos EUA pode afetar exportações do Paraná; veja os produtos",
-      "resumo": "Tarifa de 25% dos EUA pode afetar exportações do Paraná; veja os produtos Gazeta do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaW1ZenRrdGJ3NjlISnpKUGF5ZXhjUnlTYU1jMWhRczJORmc0cDhfWU5zY0lKRXpwcWVfRC1tWTlRWnF3RkhLelJpQ01wTzl5TExtTHVLazE3ZXF6QTBydG9LeHNEbEVTQ3ZCWnlwRDRUVm4ybzk1NjdLeTdNY184LVRzRHNnSnRSczYtMG9pT29nZw?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-03T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "baixa",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "exportações"
-      ]
-    },
-    {
-      "id": "1d1283ebda538e5ec1c8",
-      "titulo": "Fiep apresenta defesa contra novas tarifas dos EUA e participará de audiência em Washington",
-      "resumo": "Fiep apresenta defesa contra novas tarifas dos EUA e participará de audiência em Washington HojePR",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmpRSXRCMmV2emFzakFXcVY5OGZKQkFSQUNia0xDVF9ZMzh4T3VxRXNubVoza2MzVkZyNHRxSTlvbVphTDlZQnBqQ1E1bGFTbHJDUGh0TE5hYXpVUXFJMjlReWFESlNwVXNxSVJEeENsc3RZdzQzSGFteVhIR19DOV9Mdks0LXhJQzBQaEprb1c3dnJnWGFmbXgyTm9HaUZRVm93UzBLN1NrbWN3SGFkYQ?oc=5",
-      "fonte": "HojePR",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-02T19:12:14-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
       ]
     }
   ]
