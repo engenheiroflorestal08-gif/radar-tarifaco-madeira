@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2026-12-31T14:40:12.546450-03:00",
+    "atualizado_em": "2027-01-01T14:54:04.574676-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 228,
+    "novos_itens_encontrados": 226,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-31T14:40:12.503402-03:00",
+      "data_publicacao": "2027-01-01T14:54:04.525943-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-31T14:40:12.488733-03:00",
+      "data_publicacao": "2027-01-01T14:54:04.509318-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2026-12-31T14:40:12.472925-03:00",
+      "data_publicacao": "2027-01-01T14:54:04.487105-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -3570,6 +3570,22 @@
       ]
     },
     {
+      "id": "c333105da0c4ab187c2e",
+      "titulo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA",
+      "resumo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUtvUXE5WGtjYnRIQmkyZ3FUNnBDakhDSGcxU0NFNEJwaU5TdkRtUzVEMGRyU3h4OS1Ld2s2RUQ4ZGI0akhYM1R1WXktZHBKNDhxb08yNWNZYzVLSkI2VGpMdWRFYnFNcFFyaU5KMEsySWF5UEhUUjBudUtWVmx2c21wN3Q2RGNlXzk2eThZSjNqSFFiVjg3R1AwU2JyRUhQZ05qOHNIdW5xOVYy0gGyAUFVX3lxTE1tSGYzNnhPemVCZ1Y4SGtIWmpQa2VCdDhzYno4NllEM3hjRDl0RXR4bEdQUEdadEp1VHJxaFNYeU5xNWFRUmYzQWJRRzhNR1RGcW5Dc2NKUi0zZGN2SS1XV3ZmZWlBdlVjRjRLak1NWTdsQmYxSGxhWktJNklScVhfRDFseU1UOE14dGlIOS1kV2hyblU0YXhTZ3l1b0hWeU1QRjdKdWxtS28zRzBNNE82ZkE?oc=5",
+      "fonte": "InfoMoney",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-06T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "alta",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa",
+        "Brasil"
+      ]
+    },
+    {
       "id": "d40aa12410cd6c1b91c5",
       "titulo": "Mais de 4 mil produtos podem ser afetados por tarifaço dos EUA, aponta CNI",
       "resumo": "Mais de 4 mil produtos podem ser afetados por tarifaço dos EUA, aponta CNI CNN Brasil",
@@ -3599,22 +3615,6 @@
       "tags": [
         "tarifa",
         "USTR"
-      ]
-    },
-    {
-      "id": "c333105da0c4ab187c2e",
-      "titulo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA",
-      "resumo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUtvUXE5WGtjYnRIQmkyZ3FUNnBDakhDSGcxU0NFNEJwaU5TdkRtUzVEMGRyU3h4OS1Ld2s2RUQ4ZGI0akhYM1R1WXktZHBKNDhxb08yNWNZYzVLSkI2VGpMdWRFYnFNcFFyaU5KMEsySWF5UEhUUjBudUtWVmx2c21wN3Q2RGNlXzk2eThZSjNqSFFiVjg3R1AwU2JyRUhQZ05qOHNIdW5xOVYy0gGyAUFVX3lxTE1tSGYzNnhPemVCZ1Y4SGtIWmpQa2VCdDhzYno4NllEM3hjRDl0RXR4bEdQUEdadEp1VHJxaFNYeU5xNWFRUmYzQWJRRzhNR1RGcW5Dc2NKUi0zZGN2SS1XV3ZmZWlBdlVjRjRLak1NWTdsQmYxSGxhWktJNklScVhfRDFseU1UOE14dGlIOS1kV2hyblU0YXhTZ3l1b0hWeU1QRjdKdWxtS28zRzBNNE82ZkE?oc=5",
-      "fonte": "InfoMoney",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
       ]
     },
     {
