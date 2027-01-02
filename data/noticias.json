@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "atualizado_em": "2027-01-01T14:54:04.574676-03:00",
+    "atualizado_em": "2027-01-02T13:43:55.418773-03:00",
     "descricao": "Monitoramento automático de notícias públicas sobre tarifas, comércio exterior e indústria brasileira da madeira.",
     "versao": "1.0.0",
     "total_fontes_consultadas": 12,
-    "novos_itens_encontrados": 226,
+    "novos_itens_encontrados": 227,
     "falhas_de_coleta": []
   },
   "noticias": [
@@ -15,7 +15,7 @@
       "url": "https://www.gov.br/mdic/pt-br/centrais-de-conteudo",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2027-01-01T14:54:04.525943-03:00",
+      "data_publicacao": "2027-01-02T13:43:55.359412-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -32,7 +32,7 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/sdic",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2027-01-01T14:54:04.509318-03:00",
+      "data_publicacao": "2027-01-02T13:43:55.339668-03:00",
       "categoria": "Política tarifária",
       "prioridade": "alta",
       "foco_madeira": false,
@@ -50,7 +50,7 @@
       "url": "https://www.gov.br/mdic/pt-br/composicao/se",
       "fonte": "MDIC",
       "tipo_fonte": "Oficial",
-      "data_publicacao": "2027-01-01T14:54:04.487105-03:00",
+      "data_publicacao": "2027-01-02T13:43:55.317161-03:00",
       "categoria": "Política tarifária",
       "prioridade": "media",
       "foco_madeira": false,
@@ -2519,21 +2519,6 @@
       ]
     },
     {
-      "id": "59eb988bcda0561f98e6",
-      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
-      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
-      "fonte": "O GLOBO",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-17T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
       "id": "39ce3ed3a8310c5a5bb8",
       "titulo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento",
       "resumo": "Tarifaço dos EUA pode impactar em mais de meio bilhão de dólares em exportações no RS, diz levantamento G1",
@@ -2547,6 +2532,21 @@
       "tags": [
         "tarifa",
         "exportações"
+      ]
+    },
+    {
+      "id": "59eb988bcda0561f98e6",
+      "titulo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA",
+      "resumo": "Resposta política, socorro a empresas e retaliação adiada: como o governo decidiu reagir ao novo tarifaço dos EUA O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3JiTlRRY1NCNlg2QlFUbUdkYXVkemVRY0Q4SnZ4VDIzVFNjZzdNcFhtZ2ZKT3FHWm5tcnlmUDJHSW9iNTgtQ3AwTDVCQjhhNHlMWE1TbTEtZkh0N1c5ak53RUlnbDJNbGdoSDA0ZG85a3BOdWpTeXRBRWhyV2xqUHVlcmdFWGdkLUwteWNkVVBXT1A2MG8wQlNCUUZoN3RmUGljelJ0aU1Ra1BJY0RrQXJFNmlJRzNnS0JUSWd2cU5yNFZfRlAwLWlVU2lFSGllT0NaQjRYbF9lMU1yZUVKMV9zeGNDNUJBUWlkOWwtR1NUcGJLR3JkUnZoM2RUdnPSAY4CQVVfeXFMTkdqUWJQbUVxQVo1Sy1nMXpYTDVWeGhLQ19yNlNGYXp6TWJPV3lwUl95eS00eHlLdERPd2RrQVJmOE1jQkt0OU9FRzJjdmkyRGJqcDRpbEYxdmZFWWdrUTE0YVllOXlVM3RtcjVRSkRFXzBPYmswVjYzMzFJaFJsT1prTVYzRXh6YzlQeE12Y1VRWkdybHE5aTdKS0lWRUJnMjlMSkVzaS1nVk1oRVNISVRCbE9tZFBOTUY4RHF0UEtYTWVndGFwM1d4bTFCQUdfUVktWi02aDNRQXc0X0lVemVHczFjQUJwUHA4NHgtaW9FazBvT2Q3V09VT2ZwU1ctT0YyWlhaS0VmXzcydlhB?oc=5",
+      "fonte": "O GLOBO",
+      "tipo_fonte": "Imprensa",
+      "data_publicacao": "2026-07-17T04:00:00-03:00",
+      "categoria": "Política tarifária",
+      "prioridade": "media",
+      "foco_madeira": false,
+      "tags": [
+        "tarifa"
       ]
     },
     {
@@ -3564,84 +3564,6 @@
       "data_publicacao": "2026-07-07T04:00:00-03:00",
       "categoria": "Política tarifária",
       "prioridade": "baixa",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa"
-      ]
-    },
-    {
-      "id": "c333105da0c4ab187c2e",
-      "titulo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA",
-      "resumo": "Empresas brasileiras pressionam contra tarifaço em audiências nos EUA InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWUtvUXE5WGtjYnRIQmkyZ3FUNnBDakhDSGcxU0NFNEJwaU5TdkRtUzVEMGRyU3h4OS1Ld2s2RUQ4ZGI0akhYM1R1WXktZHBKNDhxb08yNWNZYzVLSkI2VGpMdWRFYnFNcFFyaU5KMEsySWF5UEhUUjBudUtWVmx2c21wN3Q2RGNlXzk2eThZSjNqSFFiVjg3R1AwU2JyRUhQZ05qOHNIdW5xOVYy0gGyAUFVX3lxTE1tSGYzNnhPemVCZ1Y4SGtIWmpQa2VCdDhzYno4NllEM3hjRDl0RXR4bEdQUEdadEp1VHJxaFNYeU5xNWFRUmYzQWJRRzhNR1RGcW5Dc2NKUi0zZGN2SS1XV3ZmZWlBdlVjRjRLak1NWTdsQmYxSGxhWktJNklScVhfRDFseU1UOE14dGlIOS1kV2hyblU0YXhTZ3l1b0hWeU1QRjdKdWxtS28zRzBNNE82ZkE?oc=5",
-      "fonte": "InfoMoney",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "d40aa12410cd6c1b91c5",
-      "titulo": "Mais de 4 mil produtos podem ser afetados por tarifaço dos EUA, aponta CNI",
-      "resumo": "Mais de 4 mil produtos podem ser afetados por tarifaço dos EUA, aponta CNI CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeURVOU11R3dxVnB6eGdtNWxUcDdCX3VRWEV2d0JfenZpaUhEVlZGRkR5cTZNVDVtSnY3TXk5LVlBVFg4YmNQcGd0MGd5Sk1xWnVtcWt6LV9KMXRSZzRsRWpSTVpsTE1yMlpBVkRIV2w2Z0JvajlqYjI0eXpuNWtpZnhad2dGMmJDX2ZPYnJPR0xhS1JFTVNPdjBBTzI0VXlXWmMwQ0FrMElWZlEwUE1UM2RpZFk0T3A3WmlRVExmdlEwWXYtWTc5ZVNCNEg?oc=5",
-      "fonte": "CNN Brasil",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "alta",
-      "foco_madeira": false,
-      "tags": [
-        "tarifa",
-        "Brasil"
-      ]
-    },
-    {
-      "id": "3ee3a576e4f8434ea0c1",
-      "titulo": "Representantes da indústria madeireira vão aos EUA apresentar defesa contra novo tarifaço",
-      "resumo": "Representantes da indústria madeireira vão aos EUA apresentar defesa contra novo tarifaço Grupo RBJ de Comunicação",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkgxa2lNbVFVVHJTVXd3UzQtQ0pSRVFHZkdWLUcwbWRnRWRoN3NaVVI3bHRJTGJGREltSlNDOFR5aGZGRERWeUxkNVBoX3ZCWmo0VFB0MFJSWUVpS0d6X1c2YnJFZjhiLWpCeFJYbk9fNlEwOVBEUUMwNGJXQzhEeWdmaUtiRmNSVkh5NURyWUtXaWp2MWhMU0FfWlNaMmFwRVhiWnR3UFdpV0hZQlE?oc=5",
-      "fonte": "Grupo RBJ de Comunicação",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Indústria da madeira",
-      "prioridade": "alta",
-      "foco_madeira": true,
-      "tags": [
-        "tarifa",
-        "USTR"
-      ]
-    },
-    {
-      "id": "7cbc66661e023eda8d29",
-      "titulo": "Setores brasileiros contestam sobretaxa de 25% dos EUA e defendem negociação no primeiro dia de audiência pública em Washington",
-      "resumo": "Setores brasileiros contestam sobretaxa de 25% dos EUA e defendem negociação no primeiro dia de audiência pública em Washington Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ1VBRXd5S1JwelRYWF9QMmdIWGFubVowamRqQkN5em1CekkxX2JrY1REVDJBeldPc3hoMTUwYkNUT1F2MXMxQWc5NUtvcDlTQjlZVkpmWTBvVWNaVlk4X3dlWGhTWG9qV3FKM0kwOXdSUC1kX3lxNUppakQzUDFGbmthVWZkNjJKMlpIMG5tVk42ZmV4OHBueVhPeFlDSHd5czZSdkxHTUI4ZVcyaWZyR2dsNVRNSkNMQjZOLThFaGtiNWIxal92TGpOZ05OcUhaSlhnMU5ZenU2LWx4aVBxd3pzRndCNFRDd2cxNzdnU1FwcHViWHFIQllldnlSakFp?oc=5",
-      "fonte": "Times Brasil | CNBC",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
-      "foco_madeira": false,
-      "tags": [
-        "Brasil"
-      ]
-    },
-    {
-      "id": "d6da75b0fd39f7da4595",
-      "titulo": "Empresas vão aos EUA hoje tentar barrar tarifaço; veja os argumentos",
-      "resumo": "Empresas vão aos EUA hoje tentar barrar tarifaço; veja os argumentos Época Negócios",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTMyVzdwcDQ5dncxd3RDdldFVGI2ekRnck9CenFKdnNRcGxZX2FMZjQ3c054ZWg3ZFdJMlBjRjNUdVk2MnM5WU1aQkNsQUJJYUs3dGwyNEcxRGtvX3FFcUFHRXFhWThMSFNQdlI0dFVnRGEwTzFDQ3laR3piLVVEcUxFT2VMN1p5NUY3bmgtSDhZSkFzV1hKbXFoM1pyUDR4MVdVeDRuZm9EbTJxTnkxRzdrbjV6ZXNJVTBVUWRFQTJnTnpta2fSAdQBQVVfeXFMT19xX3UzYUtvMUYyR2ZlUzFzcjJ4LTR2dU9IZS11WmJabWJ5WjZ2Vl9zT2ZpNW5CakhhUUFSZnhrdUJQWTBaVEZnc2ozMnAzOWZta19GXzNsMEtKcXZnUFBNY1RzNV84dWdaTGR5NkUxTEpNOHVsTThIZmhxSWF5MkZUcTEyWEg1Vk5sV3VhVHVEeVJzV2UtU1JxR1E2N2stbERwZW54bFNiS1ZEeks3ZEMzVTZGRENycUJDV3ZnX2I0ek44UFg1dGxCU0dCV3ozbldSRnY?oc=5",
-      "fonte": "Época Negócios",
-      "tipo_fonte": "Imprensa",
-      "data_publicacao": "2026-07-06T04:00:00-03:00",
-      "categoria": "Política tarifária",
-      "prioridade": "media",
       "foco_madeira": false,
       "tags": [
         "tarifa"
